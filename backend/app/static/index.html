@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>当一个文科生决定转行</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #FFF9E6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        .form-section {
+            background: #fff;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .section-header {
+            padding: 20px 24px;
+            background: #fff;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .section-header:hover {
+            background: #fafafa;
+        }
+
+        .section-header.active {
+            background: #fafafa;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .section-title .num {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background: #FFD93D;
+            color: #333;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 12px;
+            margin-right: 10px;
+        }
+
+        .section-arrow {
+            font-size: 12px;
+            color: #999;
+            transition: transform 0.3s;
+        }
+
+        .section-header.active .section-arrow {
+            transform: rotate(180deg);
+        }
+
+        .section-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .section-body.open {
+            max-height: 2000px;
+        }
+
+        .section-content {
+            padding: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group:last-child {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        label .required {
+            color: #e74c3c;
+            margin-left: 2px;
+        }
+
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+
+        input[type="text"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #333;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .checkbox-group,
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .checkbox-item,
+        .radio-item {
+            position: relative;
+        }
+
+        .checkbox-item input,
+        .radio-item input {
+            position: absolute;
+            opacity: 0;
+        }
+
+        .checkbox-item label,
+        .radio-item label {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #f5f5f5;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-bottom: 0;
+            border: 1px solid transparent;
+        }
+
+        .checkbox-item input:checked + label,
+        .radio-item input:checked + label {
+            background: #FFD93D;
+            color: #333;
+        }
+
+        .checkbox-item label:hover,
+        .radio-item label:hover {
+            background: #e8e8e8;
+        }
+
+        .checkbox-item input:checked + label:hover {
+            background: #444;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: #FFD93D;
+            color: #333;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-top: 24px;
+            box-shadow: 0 4px 12px rgba(255, 217, 61, 0.4);
+        }
+
+        .submit-btn:hover {
+            background: #FFE066;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 217, 61, 0.5);
+        }
+
+        .submit-btn:disabled {
+            background: #E5D9B6;
+            color: #999;
+            cursor: not-allowed;
+            box-shadow: none;
+            transform: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid #FFF9E6;
+            border-top-color: #FFD93D;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .result {
+            background: #fff;
+            border-radius: 12px;
+            padding: 32px;
+            margin-top: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .result h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .result-content {
+            line-height: 1.8;
+        }
+
+        .result-content h3 {
+            font-size: 16px;
+            margin: 24px 0 12px;
+            color: #1a1a1a;
+        }
+
+        .result-content p {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .error {
+            color: #e74c3c;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px 16px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .section-content {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🐥 当一个文科生决定转行</h1>
+            <p>不用准备好了再出发 ✨</p>
+        </div>
+
+        <form id="careerForm">
+            <!-- 区块1：基本信息 -->
+            <div class="form-section">
+                <div class="section-header active" onclick="toggleSection(this)">
+                    <div class="section-title">
+                        <span class="num">1</span>📝 基本信息
+                    </div>
+                    <span class="section-arrow">▼</span>
+                </div>
+                <div class="section-body open">
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label>专业 <span class="required">*</span></label>
+                            <select name="major" required>
+                                <option value="">请选择</option>
+                                <option value="中文">中文/汉语言文学</option>
+                                <option value="历史">历史学</option>
+                                <option value="哲学">哲学</option>
+                                <option value="英语">英语/外语</option>
+                                <option value="教育">教育学</option>
+                                <option value="社会学">社会学</option>
+                                <option value="新闻传播">新闻传播</option>
+                                <option value="法学">法学</option>
+                                <option value="其他">其他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>学历 <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" name="degree" id="deg1" value="本科" checked>
+                                    <label for="deg1">本科</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="degree" id="deg2" value="硕士">
+                                    <label for="deg2">硕士</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="degree" id="deg3" value="博士">
+                                    <label for="deg3">博士</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>当前状态 <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" name="status" id="st1" value="在校生" checked>
+                                    <label for="st1">在校生</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="status" id="st2" value="应届生">
+                                    <label for="st2">应届生</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="status" id="st3" value="在职1年内">
+                                    <label for="st3">在职1年内</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="status" id="st4" value="在职1-3年">
+                                    <label for="st4">在职1-3年</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="status" id="st5" value="在职3年+">
+                                    <label for="st5">在职3年+</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>目标城市（可多选） <span class="required">*</span></label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city1" value="北京">
+                                    <label for="city1">北京</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city2" value="上海">
+                                    <label for="city2">上海</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city3" value="广州">
+                                    <label for="city3">广州</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city4" value="深圳">
+                                    <label for="city4">深圳</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city5" value="杭州">
+                                    <label for="city5">杭州</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city6" value="成都">
+                                    <label for="city6">成都</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="cities" id="city7" value="其他">
+                                    <label for="city7">其他</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 区块2：技能与经历 -->
+            <div class="form-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <div class="section-title">
+                        <span class="num">2</span>💪 技能与经历
+                    </div>
+                    <span class="section-arrow">▼</span>
+                </div>
+                <div class="section-body">
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label>实习/工作经历</label>
+                            <textarea name="experience" placeholder="简单描述你的经历，如：曾在某公众号实习，负责排版和选题"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>自评核心技能（可多选） <span class="required">*</span></label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk1" value="写作">
+                                    <label for="sk1">写作</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk2" value="沟通表达">
+                                    <label for="sk2">沟通表达</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk3" value="数据分析">
+                                    <label for="sk3">数据分析</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk4" value="设计审美">
+                                    <label for="sk4">设计审美</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk5" value="项目管理">
+                                    <label for="sk5">项目管理</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk6" value="演讲展示">
+                                    <label for="sk6">演讲展示</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk7" value="用户洞察">
+                                    <label for="sk7">用户洞察</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="skills" id="sk8" value="创意策划">
+                                    <label for="sk8">创意策划</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>工具掌握（可多选）</label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool1" value="Office">
+                                    <label for="tool1">Office</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool2" value="PS">
+                                    <label for="tool2">PS</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool3" value="PR">
+                                    <label for="tool3">PR</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool4" value="Python">
+                                    <label for="tool4">Python</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool5" value="SQL">
+                                    <label for="tool5">SQL</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool6" value="Figma">
+                                    <label for="tool6">Figma</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="tools" id="tool7" value="剪映">
+                                    <label for="tool7">剪映</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>作品/成果</label>
+                            <textarea name="portfolio" placeholder="如：个人小红书账号500粉丝、发表的文章链接、组织的活动等"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 区块3：转行意向 -->
+            <div class="form-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <div class="section-title">
+                        <span class="num">3</span>🎯 转行意向
+                    </div>
+                    <span class="section-arrow">▼</span>
+                </div>
+                <div class="section-body">
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label>感兴趣的方向（可多选） <span class="required">*</span></label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int1" value="产品经理">
+                                    <label for="int1">产品经理</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int2" value="用户运营">
+                                    <label for="int2">用户运营</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int3" value="内容运营">
+                                    <label for="int3">内容运营</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int4" value="市场策划">
+                                    <label for="int4">市场策划</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int5" value="品牌公关">
+                                    <label for="int5">品牌公关</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int6" value="HR">
+                                    <label for="int6">HR</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int7" value="数据分析">
+                                    <label for="int7">数据分析</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" name="interests" id="int8" value="内容创作">
+                                    <label for="int8">内容创作</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>目标岗位关键词</label>
+                            <input type="text" name="target_job" placeholder="如：用户运营、品牌策划（不填则由系统推荐）">
+                        </div>
+
+                        <div class="form-group">
+                            <label>可接受的学习投入 <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" name="study_months" id="sm1" value="3个月" checked>
+                                    <label for="sm1">3个月</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="study_months" id="sm2" value="6个月">
+                                    <label for="sm2">6个月</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" name="study_months" id="sm3" value="1年">
+                                    <label for="sm3">1年</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">🚀 生成我的转行规划</button>
+        </form>
+
+        <div id="result" style="display: none;"></div>
+    </div>
+
+    <script>
+        // 折叠展开
+        function toggleSection(header) {
+            const body = header.nextElementSibling;
+            const isOpen = body.classList.contains('open');
+
+            // 关闭所有
+            document.querySelectorAll('.section-body').forEach(b => b.classList.remove('open'));
+            document.querySelectorAll('.section-header').forEach(h => h.classList.remove('active'));
+
+            // 打开当前（如果之前是关闭的）
+            if (!isOpen) {
+                body.classList.add('open');
+                header.classList.add('active');
+            }
+        }
+
+        // 表单提交
+        document.getElementById('careerForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(e.target);
+            const data = {
+                major: formData.get('major'),
+                degree: formData.get('degree'),
+                status: formData.get('status'),
+                cities: formData.getAll('cities'),
+                experience: formData.get('experience') || '',
+                skills: formData.getAll('skills'),
+                tools: formData.getAll('tools'),
+                portfolio: formData.get('portfolio') || '',
+                interests: formData.getAll('interests'),
+                target_job: formData.get('target_job') || '',
+                study_months: formData.get('study_months')
+            };
+
+            // 验证必填
+            if (!data.major || data.cities.length === 0 || data.skills.length === 0 || data.interests.length === 0) {
+                alert('请填写所有必填项');
+                return;
+            }
+
+            const btn = e.target.querySelector('.submit-btn');
+            const resultDiv = document.getElementById('result');
+
+            btn.disabled = true;
+            btn.textContent = '正在生成中...';
+
+            resultDiv.style.display = 'block';
+            resultDiv.innerHTML = `
+                <div class="loading">
+                    <div class="loading-spinner"></div>
+                    <p>正在爬取招聘数据并生成规划...</p>
+                    <p style="color: #999; font-size: 13px;">大约需要30-60秒</p>
+                </div>
+            `;
+            resultDiv.scrollIntoView({ behavior: 'smooth' });
+
+            try {
+                const response = await fetch('/api/generate-report', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                if (!response.ok) {
+                    throw new Error('生成失败，请稍后重试');
+                }
+
+                const result = await response.json();
+
+                // 渲染Markdown风格的报告
+                resultDiv.innerHTML = `
+                    <div class="result">
+                        <div class="result-content">${formatReport(result.report)}</div>
+                    </div>
+                `;
+            } catch (error) {
+                resultDiv.innerHTML = `<div class="error">${error.message}</div>`;
+            } finally {
+                btn.disabled = false;
+                btn.textContent = '生成我的转行规划';
+            }
+        });
+
+        // 格式化报告（简单的Markdown转HTML）
+        function formatReport(text) {
+            return text
+                .replace(/^# (.*$)/gm, '<h2>$1</h2>')
+                .replace(/^## (.*$)/gm, '<h3>$1</h3>')
+                .replace(/^### (.*$)/gm, '<h4>$1</h4>')
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/- (.*$)/gm, '<li>$1</li>')
+                .replace(/\n\n/g, '</p><p>')
+                .replace(/^/, '<p>')
+                .replace(/$/, '</p>')
+                .replace(/<li>(.*)<\/li>/g, '<ul><li>$1</li></ul>')
+                .replace(/<\/ul>\s*<ul>/g, '');
+        }
+    </script>
+</body>
+</html>

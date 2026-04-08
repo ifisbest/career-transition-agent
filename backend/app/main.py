@@ -1,5 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 from typing import List, Optional
 import os
@@ -10,7 +12,7 @@ from .agent.mock_report_generator import MockReportGenerator
 
 load_dotenv()
 
-app = FastAPI(title="当一个文科生决定转行 API", version="1.0.0")
+app = FastAPI(title="当一个文科生决定转行", version="1.0.0")
 
 # CORS 配置
 app.add_middleware(
@@ -68,3 +70,14 @@ async def generate_report(profile: UserProfile):
 @app.get("/health")
 async def health_check():
     return {"status": "ok"}
+
+
+# 静态文件托管（前端）
+@app.get("/")
+async def serve_frontend():
+    """返回前端页面"""
+    return FileResponse(os.path.join(os.path.dirname(__file__), "static", "index.html"))
+
+
+# 如果静态文件中有其他资源（CSS/JS），也可以挂载整个目录
+# app.mount("/static", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "static")), name="static")
