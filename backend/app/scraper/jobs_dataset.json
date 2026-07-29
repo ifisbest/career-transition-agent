@@ -1,0 +1,3401 @@
+{
+ "内容运营": [
+  {
+   "title": "新媒体运营",
+   "company": "美团",
+   "salary": "8K-14K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "数据分析",
+    "选题策划",
+    "内容审核"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营专员",
+   "company": "得物",
+   "salary": "13K-17K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "账号运营",
+    "内容审核",
+    "短视频脚本",
+    "热点追踪",
+    "用户增长"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "知乎",
+   "salary": "8K-13K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "热点追踪",
+    "图文编辑",
+    "选题策划"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营（实习转正）",
+   "company": "作业帮",
+   "salary": "13K-16K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "选题策划",
+    "内容审核",
+    "社区运营",
+    "图文编辑"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体运营",
+   "company": "Soul",
+   "salary": "12K-16K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "社区运营",
+    "用户增长",
+    "图文编辑",
+    "数据分析"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "知乎",
+   "salary": "14K-20K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户增长",
+    "短视频脚本",
+    "社区运营"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "完美日记",
+   "salary": "10K-15K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "选题策划",
+    "热点追踪",
+    "AIGC工具",
+    "图文编辑"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "Soul",
+   "salary": "10K-13K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "社区运营",
+    "AIGC工具",
+    "短视频脚本",
+    "账号运营",
+    "图文编辑"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "猿辅导",
+   "salary": "7K-9K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "选题策划",
+    "短视频脚本",
+    "账号运营",
+    "用户增长",
+    "社区运营"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体运营",
+   "company": "滴滴",
+   "salary": "9K-15K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "用户增长",
+    "文案撰写",
+    "社区运营"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "某跨境电商",
+   "salary": "12K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "内容审核",
+    "爆款方法论",
+    "文案撰写"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "小红书",
+   "salary": "9K-12K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "爆款方法论",
+    "用户增长",
+    "选题策划"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "百度",
+   "salary": "14K-20K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "爆款方法论",
+    "热点追踪",
+    "社区运营",
+    "短视频脚本",
+    "图文编辑"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营专员",
+   "company": "某AI创业公司",
+   "salary": "9K-11K·14薪",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "AIGC工具",
+    "热点追踪",
+    "文案撰写"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "腾讯",
+   "salary": "14K-17K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "内容审核",
+    "数据分析",
+    "AIGC工具"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "美团",
+   "salary": "13K-17K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "用户增长",
+    "文案撰写",
+    "选题策划",
+    "账号运营"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营（实习转正）",
+   "company": "滴滴",
+   "salary": "8K-13K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "社区运营",
+    "用户增长",
+    "热点追踪"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营专员",
+   "company": "拼多多",
+   "salary": "7K-10K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "用户增长",
+    "爆款方法论",
+    "热点追踪",
+    "短视频脚本"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营（实习转正）",
+   "company": "知乎",
+   "salary": "11K-14K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "爆款方法论",
+    "内容审核",
+    "用户增长",
+    "数据分析",
+    "热点追踪"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "社区内容运营",
+   "company": "某SaaS公司",
+   "salary": "9K-11K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "内容审核",
+    "数据分析",
+    "文案撰写",
+    "爆款方法论",
+    "选题策划"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体运营",
+   "company": "某MCN机构",
+   "salary": "14K-20K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "AIGC工具",
+    "文案撰写",
+    "爆款方法论",
+    "选题策划",
+    "短视频脚本"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "社区内容运营",
+   "company": "某AI创业公司",
+   "salary": "12K-14K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "数据分析",
+    "账号运营",
+    "社区运营",
+    "用户增长"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体运营",
+   "company": "理想汽车",
+   "salary": "11K-15K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "社区运营",
+    "数据分析",
+    "图文编辑",
+    "选题策划",
+    "热点追踪"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营专员",
+   "company": "猿辅导",
+   "salary": "14K-20K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "选题策划",
+    "数据分析",
+    "社区运营",
+    "爆款方法论",
+    "内容审核"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "作业帮",
+   "salary": "11K-13K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "社区运营",
+    "文案撰写",
+    "选题策划",
+    "短视频脚本"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "瑞幸咖啡",
+   "salary": "9K-15K·14薪",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "短视频脚本",
+    "内容审核",
+    "文案撰写",
+    "选题策划",
+    "账号运营"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "某SaaS公司",
+   "salary": "10K-12K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "图文编辑",
+    "文案撰写",
+    "爆款方法论",
+    "热点追踪"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "作业帮",
+   "salary": "12K-17K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "短视频脚本",
+    "文案撰写",
+    "数据分析"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "内容运营",
+   "company": "百度",
+   "salary": "11K-14K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "热点追踪",
+    "爆款方法论",
+    "用户增长",
+    "图文编辑"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  },
+  {
+   "title": "公众号运营",
+   "company": "B站",
+   "salary": "8K-12K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "内容审核",
+    "短视频脚本",
+    "爆款方法论",
+    "图文编辑",
+    "文案撰写"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "拼多多",
+   "salary": "10K-14K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "AIGC工具",
+    "内容审核",
+    "选题策划",
+    "短视频脚本"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "短视频运营",
+   "company": "蕉下",
+   "salary": "12K-14K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "账号运营",
+    "图文编辑",
+    "AIGC工具"
+   ],
+   "description": "负责品牌新媒体矩阵运营，产出优质图文/短视频内容，提升粉丝活跃与转化",
+   "source": "dataset"
+  },
+  {
+   "title": "社区内容运营",
+   "company": "美团",
+   "salary": "11K-16K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "数据分析",
+    "热点追踪",
+    "短视频脚本",
+    "AIGC工具",
+    "爆款方法论"
+   ],
+   "description": "负责平台内容的选题、生产与分发，通过数据复盘持续优化内容效果",
+   "source": "dataset"
+  },
+  {
+   "title": "内容策划运营",
+   "company": "腾讯",
+   "salary": "13K-18K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "图文编辑",
+    "用户增长",
+    "账号运营",
+    "AIGC工具",
+    "热点追踪"
+   ],
+   "description": "围绕目标用户策划内容专题，跟踪热点，撰写高质量文案并主导落地",
+   "source": "dataset"
+  }
+ ],
+ "用户运营": [
+  {
+   "title": "私域运营",
+   "company": "快手",
+   "salary": "11K-14K·14薪",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "数据分析",
+    "CRM工具",
+    "用户画像"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "私域运营",
+   "company": "某AI创业公司",
+   "salary": "11K-14K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "用户访谈",
+    "数据分析",
+    "私域搭建",
+    "SQL",
+    "留存优化"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营（B端）",
+   "company": "三顿半",
+   "salary": "11K-17K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "留存优化",
+    "裂变增长",
+    "SQL"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户增长运营",
+   "company": "某SaaS公司",
+   "salary": "16K-21K",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "生命周期管理",
+    "SQL",
+    "用户访谈",
+    "裂变增长",
+    "私域搭建"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "社群运营",
+   "company": "小红书",
+   "salary": "9K-13K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "SQL",
+    "CRM工具",
+    "数据分析",
+    "用户画像",
+    "留存优化"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营",
+   "company": "元气森林",
+   "salary": "9K-14K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "私域搭建",
+    "活动策划",
+    "数据分析"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营专员",
+   "company": "某SaaS公司",
+   "salary": "11K-15K·14薪",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "留存优化",
+    "用户分层",
+    "用户访谈",
+    "私域搭建",
+    "SQL"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "私域运营",
+   "company": "Keep",
+   "salary": "14K-19K·14薪",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "SQL",
+    "数据分析",
+    "用户画像"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "用户增长运营",
+   "company": "网易",
+   "salary": "14K-20K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "用户访谈",
+    "裂变增长",
+    "用户分层"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营专员",
+   "company": "网易",
+   "salary": "12K-17K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户画像",
+    "私域搭建",
+    "生命周期管理"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "社群运营",
+   "company": "得物",
+   "salary": "8K-10K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "裂变增长",
+    "用户分层",
+    "生命周期管理",
+    "数据分析",
+    "社群管理"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营专员",
+   "company": "得物",
+   "salary": "13K-16K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "社群管理",
+    "用户访谈",
+    "数据分析",
+    "SQL",
+    "用户画像"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "社群运营",
+   "company": "携程",
+   "salary": "11K-13K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "用户访谈",
+    "CRM工具",
+    "私域搭建",
+    "留存优化"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营（B端）",
+   "company": "奈雪的茶",
+   "salary": "16K-21K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "用户访谈",
+    "用户分层",
+    "生命周期管理"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营",
+   "company": "完美日记",
+   "salary": "16K-19K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "私域搭建",
+    "生命周期管理",
+    "SQL"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "私域运营",
+   "company": "快手",
+   "salary": "11K-13K·14薪",
+   "experience": "经验不限",
+   "education": "大专",
+   "tags": [
+    "私域搭建",
+    "用户访谈",
+    "用户画像",
+    "生命周期管理"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "私域运营",
+   "company": "B站",
+   "salary": "15K-18K·14薪",
+   "experience": "经验不限",
+   "education": "大专",
+   "tags": [
+    "用户分层",
+    "SQL",
+    "生命周期管理",
+    "活动策划"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "用户增长运营",
+   "company": "小鹏汽车",
+   "salary": "11K-16K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "裂变增长",
+    "数据分析",
+    "社群管理"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "会员运营",
+   "company": "奈雪的茶",
+   "salary": "13K-18K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "私域搭建",
+    "数据分析",
+    "用户画像"
+   ],
+   "description": "搭建并运营私域社群，策划活动促进用户裂变与复购",
+   "source": "dataset"
+  },
+  {
+   "title": "社群运营",
+   "company": "美团",
+   "salary": "13K-15K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户画像",
+    "数据分析",
+    "社群管理",
+    "CRM工具"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "用户增长运营",
+   "company": "携程",
+   "salary": "12K-16K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户访谈",
+    "裂变增长",
+    "留存优化",
+    "用户画像",
+    "社群管理"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "私域运营",
+   "company": "三顿半",
+   "salary": "10K-15K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "用户分层",
+    "裂变增长",
+    "用户画像"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "会员运营",
+   "company": "元气森林",
+   "salary": "11K-13K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户分层",
+    "用户画像",
+    "SQL"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营专员",
+   "company": "小红书",
+   "salary": "14K-20K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "社群管理",
+    "数据分析",
+    "留存优化",
+    "裂变增长"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "会员运营",
+   "company": "作业帮",
+   "salary": "15K-17K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "用户访谈",
+    "私域搭建",
+    "用户画像",
+    "用户分层"
+   ],
+   "description": "负责用户全生命周期运营，设计分层策略提升活跃、留存与付费转化",
+   "source": "dataset"
+  },
+  {
+   "title": "用户增长运营",
+   "company": "元气森林",
+   "salary": "8K-13K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "裂变增长",
+    "社群管理",
+    "活动策划"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营专员",
+   "company": "京东",
+   "salary": "14K-16K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "SQL",
+    "社群管理",
+    "数据分析",
+    "用户画像",
+    "用户访谈"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  },
+  {
+   "title": "用户运营（B端）",
+   "company": "网易",
+   "salary": "12K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "活动策划",
+    "用户画像",
+    "用户访谈"
+   ],
+   "description": "通过数据洞察用户需求，制定并落地用户增长与留存方案",
+   "source": "dataset"
+  }
+ ],
+ "产品经理": [
+  {
+   "title": "策略产品经理",
+   "company": "滴滴",
+   "salary": "25K-29K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "产品设计",
+    "SQL",
+    "需求分析",
+    "竞品分析"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "AI产品经理",
+   "company": "完美日记",
+   "salary": "14K-17K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "增长策略",
+    "原型设计",
+    "SQL"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "携程",
+   "salary": "19K-23K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "逻辑思维",
+    "产品设计",
+    "跨部门协作",
+    "项目管理",
+    "竞品分析"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "某AI创业公司",
+   "salary": "20K-22K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "需求分析",
+    "逻辑思维",
+    "产品设计",
+    "项目管理",
+    "原型设计"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "增长产品经理",
+   "company": "小红书",
+   "salary": "23K-28K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "需求分析",
+    "用户研究",
+    "Axure",
+    "项目管理"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "腾讯",
+   "salary": "19K-25K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "逻辑思维",
+    "产品设计",
+    "需求分析",
+    "用户研究",
+    "数据驱动"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "B站",
+   "salary": "25K-28K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "原型设计",
+    "Axure",
+    "跨部门协作",
+    "竞品分析",
+    "逻辑思维"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "策略产品经理",
+   "company": "三顿半",
+   "salary": "10K-14K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "竞品分析",
+    "项目管理",
+    "Axure",
+    "原型设计"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "AI产品经理",
+   "company": "网易",
+   "salary": "24K-28K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "逻辑思维",
+    "项目管理",
+    "增长策略",
+    "Axure",
+    "竞品分析"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "B站",
+   "salary": "24K-27K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "跨部门协作",
+    "逻辑思维",
+    "竞品分析",
+    "SQL"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "C端产品经理",
+   "company": "携程",
+   "salary": "12K-17K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "逻辑思维",
+    "需求分析",
+    "数据驱动",
+    "竞品分析",
+    "SQL"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "某AI创业公司",
+   "salary": "12K-15K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "增长策略",
+    "逻辑思维",
+    "Axure",
+    "需求分析"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "网易",
+   "salary": "11K-15K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "跨部门协作",
+    "原型设计",
+    "需求分析"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "boss直聘",
+   "salary": "15K-17K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "SQL",
+    "增长策略",
+    "数据驱动",
+    "跨部门协作"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "某文化传媒公司",
+   "salary": "21K-25K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "逻辑思维",
+    "增长策略",
+    "原型设计"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "网易",
+   "salary": "19K-22K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "原型设计",
+    "增长策略",
+    "竞品分析",
+    "跨部门协作",
+    "逻辑思维"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "策略产品经理",
+   "company": "知乎",
+   "salary": "18K-20K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "跨部门协作",
+    "原型设计",
+    "需求分析",
+    "竞品分析"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "策略产品经理",
+   "company": "得物",
+   "salary": "24K-27K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "SQL",
+    "项目管理",
+    "用户研究"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "增长产品经理",
+   "company": "阿里巴巴",
+   "salary": "12K-16K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "需求分析",
+    "SQL",
+    "项目管理",
+    "数据驱动"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "AI产品经理",
+   "company": "小鹏汽车",
+   "salary": "26K-30K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "Axure",
+    "原型设计",
+    "数据驱动",
+    "增长策略",
+    "逻辑思维"
+   ],
+   "description": "基于数据与用户洞察规划产品功能，撰写PRD并跟进研发上线",
+   "source": "dataset"
+  },
+  {
+   "title": "产品经理",
+   "company": "百度",
+   "salary": "12K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "跨部门协作",
+    "增长策略",
+    "竞品分析",
+    "Axure",
+    "项目管理"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "增长产品经理",
+   "company": "B站",
+   "salary": "25K-27K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "增长策略",
+    "项目管理",
+    "产品设计",
+    "用户研究"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "产品助理",
+   "company": "某MCN机构",
+   "salary": "19K-24K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "竞品分析",
+    "产品设计",
+    "数据驱动",
+    "需求分析",
+    "Axure"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "B端产品经理",
+   "company": "完美日记",
+   "salary": "24K-26K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "跨部门协作",
+    "Axure",
+    "竞品分析",
+    "数据驱动",
+    "SQL"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "产品经理",
+   "company": "网易",
+   "salary": "21K-27K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "逻辑思维",
+    "用户研究",
+    "项目管理",
+    "产品设计"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "C端产品经理",
+   "company": "boss直聘",
+   "salary": "11K-15K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "产品设计",
+    "增长策略",
+    "用户研究",
+    "需求分析"
+   ],
+   "description": "负责产品需求调研、方案设计与迭代，推动跨部门协作落地",
+   "source": "dataset"
+  },
+  {
+   "title": "产品经理",
+   "company": "阿里巴巴",
+   "salary": "18K-21K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "用户研究",
+    "跨部门协作",
+    "项目管理",
+    "数据驱动",
+    "需求分析"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  },
+  {
+   "title": "产品经理",
+   "company": "喜茶",
+   "salary": "15K-19K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "用户研究",
+    "SQL",
+    "项目管理",
+    "需求分析"
+   ],
+   "description": "负责业务线产品的策略设计与增长，通过AB实验优化核心指标",
+   "source": "dataset"
+  }
+ ],
+ "市场策划": [
+  {
+   "title": "活动策划",
+   "company": "某AI创业公司",
+   "salary": "11K-17K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "内容营销",
+    "活动执行",
+    "数据复盘",
+    "公关传播",
+    "创意策划"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "活动策划",
+   "company": "滴滴",
+   "salary": "16K-22K·14薪",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "活动执行",
+    "数据复盘",
+    "预算管理",
+    "供应商对接",
+    "公关传播"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "市场营销",
+   "company": "滴滴",
+   "salary": "16K-22K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "内容营销",
+    "公关传播",
+    "社媒运营",
+    "数据复盘"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "整合营销",
+   "company": "百度",
+   "salary": "15K-20K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "数据复盘",
+    "创意策划",
+    "媒介投放",
+    "项目管理"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "整合营销",
+   "company": "猿辅导",
+   "salary": "9K-11K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "预算管理",
+    "数据复盘",
+    "活动执行"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "某SaaS公司",
+   "salary": "13K-15K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "内容营销",
+    "公关传播",
+    "预算管理"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "小红书",
+   "salary": "10K-15K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "活动执行",
+    "内容营销",
+    "公关传播",
+    "创意策划"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "营销策划",
+   "company": "阿里巴巴",
+   "salary": "8K-14K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "公关传播",
+    "内容营销",
+    "预算管理",
+    "供应商对接"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "营销策划",
+   "company": "小红书",
+   "salary": "9K-12K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "文案策划",
+    "品牌思维",
+    "预算管理",
+    "媒介投放"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌策划",
+   "company": "拼多多",
+   "salary": "16K-22K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "项目管理",
+    "品牌思维",
+    "供应商对接",
+    "社媒运营"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "市场营销",
+   "company": "网易",
+   "salary": "14K-18K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "预算管理",
+    "媒介投放",
+    "数据复盘",
+    "内容营销"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "市场专员",
+   "company": "京东",
+   "salary": "11K-16K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "公关传播",
+    "预算管理",
+    "社媒运营",
+    "文案策划"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌策划",
+   "company": "理想汽车",
+   "salary": "14K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "项目管理",
+    "活动执行",
+    "文案策划",
+    "数据复盘"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "市场营销",
+   "company": "蕉下",
+   "salary": "15K-17K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "供应商对接",
+    "文案策划",
+    "媒介投放",
+    "预算管理"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "整合营销",
+   "company": "某AI创业公司",
+   "salary": "13K-19K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "媒介投放",
+    "文案策划",
+    "项目管理"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "活动策划",
+   "company": "滴滴",
+   "salary": "13K-16K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "媒介投放",
+    "公关传播",
+    "活动执行",
+    "供应商对接",
+    "社媒运营"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "市场专员",
+   "company": "阿里巴巴",
+   "salary": "11K-13K·14薪",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "项目管理",
+    "供应商对接",
+    "品牌思维"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "完美日记",
+   "salary": "18K-22K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "内容营销",
+    "供应商对接",
+    "数据复盘",
+    "项目管理"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "京东",
+   "salary": "12K-17K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "项目管理",
+    "公关传播",
+    "活动执行"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "市场专员",
+   "company": "元气森林",
+   "salary": "17K-20K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "内容营销",
+    "公关传播",
+    "文案策划",
+    "数据复盘"
+   ],
+   "description": "制定整合营销传播方案，协调内外部资源，提升品牌声量",
+   "source": "dataset"
+  },
+  {
+   "title": "活动策划",
+   "company": "京东",
+   "salary": "15K-21K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "预算管理",
+    "品牌思维",
+    "文案策划",
+    "创意策划",
+    "数据复盘"
+   ],
+   "description": "负责品牌营销活动的策划与执行，输出创意方案并把控落地效果",
+   "source": "dataset"
+  },
+  {
+   "title": "活动策划",
+   "company": "滴滴",
+   "salary": "12K-18K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "内容营销",
+    "文案策划",
+    "项目管理",
+    "活动执行",
+    "供应商对接"
+   ],
+   "description": "制定整合营销传播方案，协调内外部资源，提升品牌声量",
+   "source": "dataset"
+  },
+  {
+   "title": "市场营销",
+   "company": "得物",
+   "salary": "13K-17K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "内容营销",
+    "预算管理",
+    "品牌思维"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  },
+  {
+   "title": "市场营销",
+   "company": "美团",
+   "salary": "16K-20K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "项目管理",
+    "品牌思维",
+    "公关传播",
+    "活动执行",
+    "媒介投放"
+   ],
+   "description": "制定整合营销传播方案，协调内外部资源，提升品牌声量",
+   "source": "dataset"
+  },
+  {
+   "title": "营销策划",
+   "company": "理想汽车",
+   "salary": "15K-17K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "品牌思维",
+    "供应商对接",
+    "活动执行"
+   ],
+   "description": "策划线上线下活动，撰写传播文案，复盘活动ROI",
+   "source": "dataset"
+  }
+ ],
+ "数据分析": [
+  {
+   "title": "运营数据分析",
+   "company": "泡泡玛特",
+   "salary": "22K-25K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "数据可视化",
+    "报告撰写",
+    "AB测试"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "B站",
+   "salary": "22K-27K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "看板搭建",
+    "Python",
+    "业务理解"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "快手",
+   "salary": "17K-23K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "看板搭建",
+    "报告撰写",
+    "Tableau",
+    "数据可视化"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "运营数据分析",
+   "company": "某MCN机构",
+   "salary": "18K-21K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "Excel",
+    "数据可视化",
+    "业务理解",
+    "逻辑思维"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "百度",
+   "salary": "13K-18K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "SQL",
+    "Tableau",
+    "看板搭建",
+    "统计分析"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析师",
+   "company": "元气森林",
+   "salary": "21K-24K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "SQL",
+    "业务理解",
+    "逻辑思维"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析师",
+   "company": "字节跳动",
+   "salary": "16K-18K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "看板搭建",
+    "AB测试",
+    "报告撰写"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "网易",
+   "salary": "14K-20K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "Excel",
+    "报告撰写",
+    "逻辑思维",
+    "看板搭建"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析师",
+   "company": "蕉下",
+   "salary": "11K-17K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "Tableau",
+    "数据可视化",
+    "Excel",
+    "看板搭建",
+    "统计分析"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "B站",
+   "salary": "15K-18K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "报告撰写",
+    "SQL",
+    "统计分析",
+    "Excel"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "运营数据分析",
+   "company": "拼多多",
+   "salary": "21K-26K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "看板搭建",
+    "统计分析",
+    "数据可视化",
+    "逻辑思维"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "元气森林",
+   "salary": "14K-20K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "Python",
+    "SQL",
+    "统计分析"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "Keep",
+   "salary": "11K-15K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "指标体系",
+    "统计分析",
+    "业务理解"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "运营数据分析",
+   "company": "某MCN机构",
+   "salary": "21K-26K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "逻辑思维",
+    "统计分析",
+    "看板搭建",
+    "业务理解",
+    "Excel"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析（运营方向）",
+   "company": "快手",
+   "salary": "14K-19K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "Excel",
+    "统计分析",
+    "业务理解"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "运营数据分析",
+   "company": "知乎",
+   "salary": "15K-20K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "统计分析",
+    "AB测试",
+    "Tableau",
+    "业务理解",
+    "SQL"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "小鹏汽车",
+   "salary": "15K-20K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "Excel",
+    "Python",
+    "统计分析"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "运营数据分析",
+   "company": "腾讯",
+   "salary": "15K-20K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "AB测试",
+    "数据可视化",
+    "看板搭建"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析师",
+   "company": "快手",
+   "salary": "21K-26K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "Tableau",
+    "看板搭建",
+    "Excel",
+    "业务理解",
+    "指标体系"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "完美日记",
+   "salary": "20K-24K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "数据可视化",
+    "逻辑思维",
+    "Excel",
+    "统计分析"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "三顿半",
+   "salary": "22K-27K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "Python",
+    "Excel",
+    "报告撰写",
+    "数据可视化",
+    "AB测试"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  },
+  {
+   "title": "数据分析（运营方向）",
+   "company": "Soul",
+   "salary": "21K-26K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "Excel",
+    "业务理解",
+    "Tableau"
+   ],
+   "description": "搭建业务指标体系与数据看板，监控核心指标并做归因分析",
+   "source": "dataset"
+  },
+  {
+   "title": "商业分析师",
+   "company": "得物",
+   "salary": "12K-18K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "逻辑思维",
+    "指标体系",
+    "看板搭建",
+    "统计分析"
+   ],
+   "description": "负责业务数据的提取、分析与可视化，输出分析报告支持决策",
+   "source": "dataset"
+  },
+  {
+   "title": "业务分析师",
+   "company": "某AI创业公司",
+   "salary": "21K-24K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "数据可视化",
+    "业务理解",
+    "报告撰写",
+    "AB测试",
+    "统计分析"
+   ],
+   "description": "通过数据分析发现业务问题与机会，提出可落地的优化建议",
+   "source": "dataset"
+  }
+ ],
+ "HR": [
+  {
+   "title": "招聘专员",
+   "company": "瑞幸咖啡",
+   "salary": "15K-17K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "业务理解",
+    "组织协调",
+    "绩效管理"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘专员",
+   "company": "Keep",
+   "salary": "7K-13K·14薪",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "绩效管理",
+    "招聘流程",
+    "业务理解",
+    "沟通能力"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "三顿半",
+   "salary": "14K-16K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "组织协调",
+    "面试技巧",
+    "员工关系",
+    "数据分析",
+    "候选人运营"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "人力资源专员",
+   "company": "快手",
+   "salary": "9K-13K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "人才评估",
+    "逻辑思维",
+    "业务理解",
+    "绩效管理",
+    "数据分析"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "HR专员",
+   "company": "阿里巴巴",
+   "salary": "11K-16K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "人才评估",
+    "沟通能力",
+    "招聘流程"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "HRBP",
+   "company": "网易",
+   "salary": "14K-19K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "人才评估",
+    "面试技巧",
+    "HR系统"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "作业帮",
+   "salary": "9K-13K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "绩效管理",
+    "逻辑思维",
+    "招聘流程"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "奈雪的茶",
+   "salary": "12K-14K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "组织协调",
+    "逻辑思维",
+    "数据分析"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "拼多多",
+   "salary": "16K-22K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "HR系统",
+    "面试技巧",
+    "候选人运营",
+    "组织协调"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "HRBP",
+   "company": "百度",
+   "salary": "13K-19K·14薪",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "员工关系",
+    "绩效管理",
+    "HR系统"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "人力资源专员",
+   "company": "某跨境电商",
+   "salary": "12K-18K·14薪",
+   "experience": "经验不限",
+   "education": "大专",
+   "tags": [
+    "绩效管理",
+    "HR系统",
+    "人才评估"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "某文化传媒公司",
+   "salary": "7K-11K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "HR系统",
+    "面试技巧",
+    "绩效管理",
+    "组织协调",
+    "业务理解"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "HRBP",
+   "company": "Keep",
+   "salary": "7K-13K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "业务理解",
+    "绩效管理",
+    "候选人运营",
+    "员工关系"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘专员",
+   "company": "小红书",
+   "salary": "12K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "候选人运营",
+    "沟通能力",
+    "员工关系",
+    "招聘流程",
+    "面试技巧"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "奈雪的茶",
+   "salary": "16K-22K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "人才评估",
+    "HR系统",
+    "员工关系",
+    "业务理解",
+    "逻辑思维"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "携程",
+   "salary": "10K-14K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "面试技巧",
+    "员工关系",
+    "业务理解",
+    "组织协调",
+    "HR系统"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "人力资源专员",
+   "company": "得物",
+   "salary": "16K-22K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "HR系统",
+    "组织协调",
+    "业务理解",
+    "沟通能力"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "HRBP",
+   "company": "某跨境电商",
+   "salary": "10K-13K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "面试技巧",
+    "业务理解",
+    "组织协调",
+    "候选人运营"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘专员",
+   "company": "快手",
+   "salary": "10K-13K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "招聘流程",
+    "业务理解",
+    "HR系统"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "HR专员",
+   "company": "某AI创业公司",
+   "salary": "11K-15K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "人才评估",
+    "数据分析",
+    "面试技巧",
+    "绩效管理",
+    "员工关系"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "组织发展专员",
+   "company": "某跨境电商",
+   "salary": "7K-12K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "候选人运营",
+    "招聘流程",
+    "人才评估",
+    "数据分析",
+    "绩效管理"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "HR专员",
+   "company": "拼多多",
+   "salary": "14K-17K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "组织协调",
+    "面试技巧",
+    "HR系统",
+    "绩效管理"
+   ],
+   "description": "作为业务伙伴支持团队人力资源工作，处理招聘、员工关系等事务",
+   "source": "dataset"
+  },
+  {
+   "title": "HR专员",
+   "company": "滴滴",
+   "salary": "12K-16K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "面试技巧",
+    "业务理解",
+    "组织协调",
+    "人才评估",
+    "招聘流程"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "人力资源专员",
+   "company": "网易",
+   "salary": "11K-16K·14薪",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "沟通能力",
+    "数据分析",
+    "候选人运营",
+    "人才评估"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘专员",
+   "company": "小鹏汽车",
+   "salary": "13K-17K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "组织协调",
+    "绩效管理",
+    "业务理解",
+    "招聘流程"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "HRBP",
+   "company": "三顿半",
+   "salary": "16K-19K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "HR系统",
+    "组织协调",
+    "沟通能力",
+    "业务理解",
+    "逻辑思维"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  },
+  {
+   "title": "组织发展专员",
+   "company": "某AI创业公司",
+   "salary": "10K-13K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "候选人运营",
+    "HR系统",
+    "面试技巧",
+    "业务理解"
+   ],
+   "description": "负责人才寻访与评估，优化招聘转化，提升人才库质量",
+   "source": "dataset"
+  },
+  {
+   "title": "招聘运营",
+   "company": "小红书",
+   "salary": "12K-18K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "逻辑思维",
+    "沟通能力",
+    "绩效管理",
+    "业务理解",
+    "招聘流程"
+   ],
+   "description": "负责招聘全流程管理，从JD撰写、渠道运营到候选人跟进与offer",
+   "source": "dataset"
+  }
+ ],
+ "内容创作": [
+  {
+   "title": "文案",
+   "company": "三顿半",
+   "salary": "13K-16K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "选题能力",
+    "故事化表达",
+    "AIGC辅助",
+    "写作功底"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体编辑",
+   "company": "元气森林",
+   "salary": "6K-11K·14薪",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "采编能力",
+    "写作功底",
+    "内容策划",
+    "选题能力"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "文案",
+   "company": "滴滴",
+   "salary": "11K-16K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "网感",
+    "文字表达",
+    "多平台适配",
+    "校对"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体编辑",
+   "company": "知乎",
+   "salary": "12K-15K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "排版",
+    "选题能力",
+    "文字表达",
+    "故事化表达",
+    "网感"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "某AI创业公司",
+   "salary": "13K-17K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "故事化表达",
+    "网感",
+    "内容策划",
+    "SEO"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "文案",
+   "company": "知乎",
+   "salary": "7K-13K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "内容策划",
+    "校对",
+    "选题能力"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "编辑",
+   "company": "猿辅导",
+   "salary": "8K-14K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "故事化表达",
+    "内容策划",
+    "写作功底"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "瑞幸咖啡",
+   "salary": "9K-14K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "采编能力",
+    "文字表达",
+    "故事化表达"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体编辑",
+   "company": "拼多多",
+   "salary": "11K-16K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "写作功底",
+    "排版",
+    "网感",
+    "故事化表达"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "瑞幸咖啡",
+   "salary": "6K-12K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "采编能力",
+    "文字表达",
+    "AIGC辅助"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "撰稿人",
+   "company": "知乎",
+   "salary": "13K-17K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "排版",
+    "多平台适配",
+    "选题能力"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "字节跳动",
+   "salary": "13K-16K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "写作功底",
+    "选题能力",
+    "内容策划",
+    "故事化表达",
+    "SEO"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "编辑",
+   "company": "小红书",
+   "salary": "9K-15K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "AIGC辅助",
+    "内容策划",
+    "SEO",
+    "多平台适配",
+    "网感"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体编辑",
+   "company": "某跨境电商",
+   "salary": "7K-12K",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "排版",
+    "故事化表达",
+    "AIGC辅助",
+    "SEO"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "美团",
+   "salary": "10K-13K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "内容策划",
+    "文字表达",
+    "写作功底",
+    "采编能力",
+    "网感"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "撰稿人",
+   "company": "瑞幸咖啡",
+   "salary": "9K-13K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "AIGC辅助",
+    "多平台适配",
+    "校对",
+    "SEO"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "阿里巴巴",
+   "salary": "12K-15K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "多平台适配",
+    "写作功底",
+    "校对"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "文案",
+   "company": "元气森林",
+   "salary": "13K-15K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "排版",
+    "写作功底",
+    "SEO",
+    "AIGC辅助"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "小红书",
+   "salary": "7K-9K",
+   "experience": "经验不限",
+   "education": "硕士",
+   "tags": [
+    "写作功底",
+    "故事化表达",
+    "网感",
+    "文字表达"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "知乎",
+   "salary": "9K-12K·14薪",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "选题能力",
+    "排版",
+    "网感",
+    "AIGC辅助"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "文案",
+   "company": "猿辅导",
+   "salary": "8K-10K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "故事化表达",
+    "AIGC辅助",
+    "写作功底",
+    "SEO"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "某文化传媒公司",
+   "salary": "10K-12K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "内容策划",
+    "SEO",
+    "AIGC辅助"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "网易",
+   "salary": "12K-14K·14薪",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "内容策划",
+    "SEO",
+    "文字表达"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "新媒体编辑",
+   "company": "腾讯",
+   "salary": "13K-17K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "校对",
+    "文字表达",
+    "选题能力",
+    "故事化表达"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "蕉下",
+   "salary": "11K-14K·14薪",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "网感",
+    "排版",
+    "写作功底",
+    "采编能力",
+    "AIGC辅助"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "文案",
+   "company": "网易",
+   "salary": "10K-13K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "校对",
+    "选题能力",
+    "多平台适配"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "快手",
+   "salary": "11K-15K·14薪",
+   "experience": "经验不限",
+   "education": "本科",
+   "tags": [
+    "写作功底",
+    "采编能力",
+    "AIGC辅助"
+   ],
+   "description": "负责各类内容的撰写与编辑，产出符合品牌调性的优质文字",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌文案",
+   "company": "某AI创业公司",
+   "salary": "12K-14K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "选题能力",
+    "写作功底",
+    "校对",
+    "排版"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "内容编辑",
+   "company": "快手",
+   "salary": "8K-13K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "校对",
+    "故事化表达",
+    "内容策划"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  },
+  {
+   "title": "编辑",
+   "company": "boss直聘",
+   "salary": "11K-15K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "网感",
+    "采编能力",
+    "AIGC辅助",
+    "选题能力"
+   ],
+   "description": "撰写营销/品牌文案，配合运营完成内容生产与分发",
+   "source": "dataset"
+  },
+  {
+   "title": "撰稿人",
+   "company": "得物",
+   "salary": "12K-16K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "网感",
+    "排版",
+    "SEO"
+   ],
+   "description": "围绕选题进行采编与创作，保证内容质量与更新节奏",
+   "source": "dataset"
+  }
+ ],
+ "品牌公关": [
+  {
+   "title": "PR经理",
+   "company": "京东",
+   "salary": "16K-21K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "品牌思维",
+    "危机处理",
+    "舆情监测",
+    "沟通谈判"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "Soul",
+   "salary": "19K-22K",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "文案撰写",
+    "资源整合",
+    "稿件撰写",
+    "危机处理",
+    "公关传播"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "三顿半",
+   "salary": "20K-25K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "活动策划",
+    "项目管理",
+    "危机处理"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "滴滴",
+   "salary": "12K-16K·14薪",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "公关传播",
+    "品牌思维",
+    "稿件撰写",
+    "媒体关系",
+    "资源整合"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "泡泡玛特",
+   "salary": "15K-21K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "公关传播",
+    "媒体关系",
+    "活动策划"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "喜茶",
+   "salary": "17K-19K",
+   "experience": "3-5年",
+   "education": "大专",
+   "tags": [
+    "项目管理",
+    "资源整合",
+    "稿件撰写",
+    "危机处理"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "小鹏汽车",
+   "salary": "16K-20K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "品牌思维",
+    "跨部门协作",
+    "文案撰写",
+    "稿件撰写"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "某MCN机构",
+   "salary": "14K-16K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "沟通谈判",
+    "媒体关系",
+    "公关传播"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "滴滴",
+   "salary": "16K-19K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "品牌思维",
+    "稿件撰写",
+    "舆情监测"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "Soul",
+   "salary": "20K-23K·14薪",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "资源整合",
+    "舆情监测",
+    "项目管理",
+    "公关传播"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "奈雪的茶",
+   "salary": "16K-18K·14薪",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "品牌思维",
+    "沟通谈判",
+    "文案撰写"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "阿里巴巴",
+   "salary": "19K-23K",
+   "experience": "应届生",
+   "education": "硕士",
+   "tags": [
+    "媒体关系",
+    "品牌思维",
+    "项目管理",
+    "跨部门协作",
+    "危机处理"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "蕉下",
+   "salary": "17K-22K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "媒体关系",
+    "危机处理",
+    "品牌思维",
+    "项目管理"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "公关专员",
+   "company": "某SaaS公司",
+   "salary": "14K-19K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "危机处理",
+    "跨部门协作",
+    "活动策划",
+    "沟通谈判",
+    "稿件撰写"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "公关专员",
+   "company": "泡泡玛特",
+   "salary": "15K-20K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "稿件撰写",
+    "项目管理",
+    "跨部门协作",
+    "舆情监测",
+    "资源整合"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "喜茶",
+   "salary": "16K-22K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "稿件撰写",
+    "活动策划",
+    "危机处理"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "作业帮",
+   "salary": "15K-17K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "品牌思维",
+    "稿件撰写",
+    "公关传播",
+    "跨部门协作",
+    "文案撰写"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "Keep",
+   "salary": "12K-18K",
+   "experience": "应届生",
+   "education": "大专",
+   "tags": [
+    "跨部门协作",
+    "媒体关系",
+    "文案撰写"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "公关专员",
+   "company": "携程",
+   "salary": "17K-23K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "文案撰写",
+    "公关传播",
+    "资源整合"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "阿里巴巴",
+   "salary": "18K-20K",
+   "experience": "3-5年",
+   "education": "硕士",
+   "tags": [
+    "稿件撰写",
+    "项目管理",
+    "媒体关系",
+    "危机处理"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "公关专员",
+   "company": "三顿半",
+   "salary": "11K-17K",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "项目管理",
+    "舆情监测",
+    "跨部门协作"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "快手",
+   "salary": "14K-20K·14薪",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "沟通谈判",
+    "活动策划",
+    "品牌思维",
+    "跨部门协作",
+    "稿件撰写"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "瑞幸咖啡",
+   "salary": "13K-17K",
+   "experience": "1-3年",
+   "education": "硕士",
+   "tags": [
+    "文案撰写",
+    "舆情监测",
+    "沟通谈判",
+    "跨部门协作"
+   ],
+   "description": "撰写新闻稿与传播物料，监测舆情并协助危机处理",
+   "source": "dataset"
+  },
+  {
+   "title": "媒介公关",
+   "company": "元气森林",
+   "salary": "9K-11K",
+   "experience": "应届生",
+   "education": "本科",
+   "tags": [
+    "媒体关系",
+    "项目管理",
+    "跨部门协作"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌传播",
+   "company": "网易",
+   "salary": "13K-15K·14薪",
+   "experience": "1-3年",
+   "education": "本科",
+   "tags": [
+    "活动策划",
+    "危机处理",
+    "沟通谈判",
+    "媒体关系",
+    "品牌思维"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "知乎",
+   "salary": "10K-13K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "媒体关系",
+    "沟通谈判",
+    "公关传播",
+    "文案撰写",
+    "跨部门协作"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  },
+  {
+   "title": "品牌公关",
+   "company": "百度",
+   "salary": "15K-20K·14薪",
+   "experience": "3-5年",
+   "education": "本科",
+   "tags": [
+    "沟通谈判",
+    "危机处理",
+    "跨部门协作",
+    "媒体关系"
+   ],
+   "description": "负责品牌公关传播与媒体关系维护，策划并执行公关活动",
+   "source": "dataset"
+  },
+  {
+   "title": "PR经理",
+   "company": "小鹏汽车",
+   "salary": "10K-16K",
+   "experience": "1-3年",
+   "education": "大专",
+   "tags": [
+    "项目管理",
+    "沟通谈判",
+    "危机处理"
+   ],
+   "description": "整合媒介资源提升品牌曝光，推动品牌形象建设",
+   "source": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "name": "腾讯",
+    "provider": "tencent",
+    "enabled": true,
+    "industry": "internet/platform/gaming/cloud",
+    "default_city": "中国大陆",
+    "page_size": 50,
+    "max_pages": 2,
+    "max_items": 1000,
+    "query_keywords": [
+      "产品",
+      "运营",
+      "用户",
+      "内容",
+      "市场",
+      "品牌",
+      "数据",
+      "分析",
+      "商业分析",
+      "经营分析",
+      "人力",
+      "人力资源",
+      "HR",
+      "HRBP",
+      "招聘",
+      "公关",
+      "传播",
+      "品牌营销",
+      "内容运营",
+      "新媒体",
+      "用户运营"
+    ]
+  },
+  {
+    "name": "字节跳动",
+    "provider": "bytedance_pending",
+    "enabled": false,
+    "industry": "internet/content/ai",
+    "default_city": "中国大陆",
+    "notes": "官网岗位搜索接口带签名/门户差异，需单独验证后启用。"
+  },
+  {
+    "name": "阿里巴巴",
+    "provider": "alibaba_pending",
+    "enabled": false,
+    "industry": "ecommerce/cloud/local-services",
+    "default_city": "中国大陆",
+    "notes": "可优先研究 alibaba.recruit.website.jobs.search 或官网页面接口，稳定后启用。"
+  },
+  {
+    "name": "拼多多",
+    "provider": "pdd_pending",
+    "enabled": false,
+    "industry": "ecommerce",
+    "default_city": "中国大陆",
+    "notes": "官网公开招聘接口待验证。"
+  },
+  {
+    "name": "美团",
+    "provider": "meituan_pending",
+    "enabled": false,
+    "industry": "local-services/ecommerce",
+    "default_city": "中国大陆",
+    "notes": "官网为前端应用，接口待验证；不稳定前不默认启用。"
+  },
+  {
+    "name": "百度",
+    "provider": "baidu_pending",
+    "enabled": false,
+    "industry": "search/ai/cloud",
+    "default_city": "中国大陆",
+    "notes": "官网页面可访问，结构化接口待验证。"
+  },
+  {
+    "name": "京东",
+    "provider": "jd_pending",
+    "enabled": false,
+    "industry": "ecommerce/logistics",
+    "default_city": "中国大陆",
+    "notes": "官网公开招聘接口待验证。"
+  },
+  {
+    "name": "小米",
+    "provider": "xiaomi_pending",
+    "enabled": false,
+    "industry": "consumer-electronics/iot",
+    "default_city": "中国大陆",
+    "notes": "官网页面可访问，结构化接口待验证。"
+  },
+  {
+    "name": "宝洁中国",
+    "provider": "pg_pending",
+    "enabled": false,
+    "industry": "fmcg",
+    "default_city": "中国大陆",
+    "url": "https://careers.pg.com.cn/cn/zh/search-results",
+    "notes": "官网招聘页可访问，但职位结果由前端平台渲染，需单独适配。"
+  },
+  {
+    "name": "联合利华中国",
+    "provider": "unilever_pending",
+    "enabled": false,
+    "industry": "fmcg",
+    "default_city": "中国大陆",
+    "url": "https://careers.unilever.com/en/china",
+    "notes": "官网招聘页可访问；需进一步适配搜索结果页后启用。"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Playbill Jobs - Technical/Theatre",
+    "url": "https://playbill.com/jobs",
+    "category": "剧场场务",
+    "enabled": true,
+    "default_city": "US",
+    "keywords": [
+      "Technical",
+      "Stage Manager",
+      "Production Manager",
+      "Production Assistant",
+      "Production Coordinator",
+      "Lighting",
+      "Electrician",
+      "House Manager",
+      "Ushers",
+      "Company Manager",
+      "Wardrobe",
+      "Carpenter"
+    ],
+    "selectors": ["article", "li", "a", "div"],
+    "href_must_contain": ["/job/"],
+    "max_items": 20,
+    "delay_seconds": 1
+  },
+  {
+    "name": "Playbill Jobs - Performer/Audition",
+    "url": "https://playbill.com/jobs",
+    "category": "音乐剧演员",
+    "enabled": true,
+    "default_city": "US",
+    "keywords": [
+      "Performer",
+      "Audition",
+      "Musical",
+      "Singer",
+      "Dancer",
+      "EPA",
+      "ECC",
+      "Casting"
+    ],
+    "selectors": ["article", "li", "a", "div"],
+    "href_must_contain": ["/job/"],
+    "max_items": 20,
+    "delay_seconds": 1
+  },
+  {
+    "name": "中文音乐剧招募页面示例",
+    "url": "https://example.com/musical-audition",
+    "category": "音乐剧演员",
+    "enabled": false,
+    "default_city": "上海",
+    "keywords": ["音乐剧", "演员招募", "试镜", "声乐", "舞蹈"],
+    "selectors": ["article", "main", "li", "a", "div"],
+    "max_items": 10,
+    "delay_seconds": 2
+  },
+  {
+    "name": "中文短剧选角页面示例",
+    "url": "https://example.com/short-drama-casting",
+    "category": "短剧演员",
+    "enabled": false,
+    "default_city": "杭州",
+    "keywords": ["短剧", "演员", "选角", "试镜", "出镜"],
+    "selectors": ["article", "main", "li", "a", "div"],
+    "max_items": 10,
+    "delay_seconds": 2
+  }
+]

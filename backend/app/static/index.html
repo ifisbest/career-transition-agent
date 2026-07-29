@@ -3,690 +3,1429 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>当一个文科生决定转行</title>
+    <title>当一个文科生决定转行 · AI 双轨转行规划</title>
+    <meta name="description" content="为文科生量身打造的 AI 职业规划助手：填写你的背景与目标，基于真实招聘数据生成近岸路径与远航路径并存的转行规划。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=ZCOOL+XiaoWei&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --paper: #fbfaf6;
+            --ink: #211912;
+            --ink-soft: #5d554d;
+            --muted: #f1ede5;
+            --muted-fg: #837b72;
+            --accent: #e89100;
+            --border: rgba(33, 25, 18, 0.09);
+            --surface: #fffdf8;
+            --destructive: #b33a2e;
+            --success: #4d9a6b;
+            --shadow: 0 20px 50px -30px rgba(0, 0, 0, 0.35);
+            --font-display: "Noto Serif SC", "Songti SC", "STSong", ui-serif, serif;
+            --font-title: "ZCOOL XiaoWei", "Noto Serif SC", "Songti SC", serif;
+            --font-sans: "Inter", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        }
+
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background: #FFF9E6;
-            color: #333;
-            line-height: 1.6;
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased;
         }
 
-        .container {
-            max-width: 600px;
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            border: 0;
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            border-bottom: 1px solid var(--border);
+            background: rgba(251, 250, 246, 0.82);
+            backdrop-filter: blur(14px);
+        }
+
+        .nav-inner {
+            max-width: 768px;
+            height: 56px;
             margin: 0 auto;
-            padding: 40px 20px;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
 
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
         }
 
-        .header h1 {
-            font-size: 28px;
-            margin-bottom: 8px;
-            color: #1a1a1a;
+        .brand-mark {
+            display: grid;
+            width: 24px;
+            height: 24px;
+            place-items: center;
+            border-radius: 6px;
+            background: var(--accent);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
         }
 
-        .header p {
-            color: #666;
-            font-size: 15px;
-        }
-
-        .form-section {
-            background: #fff;
-            border-radius: 12px;
-            margin-bottom: 16px;
+        .brand-name {
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-style: italic;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            white-space: nowrap;
             overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            text-overflow: ellipsis;
+        }
+
+        .progress {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--muted-fg);
+            font-family: var(--font-mono);
+            font-size: 11px;
+        }
+
+        .progress-track {
+            width: 80px;
+            height: 3px;
+            overflow: hidden;
+            border-radius: 999px;
+            background: var(--muted);
+        }
+
+        .progress-fill {
+            width: 0;
+            height: 100%;
+            border-radius: inherit;
+            background: var(--accent);
+            transition: width 0.45s ease;
+        }
+
+        .page {
+            max-width: 768px;
+            margin: 0 auto;
+            padding: 64px 24px 64px;
+        }
+
+        .hero {
+            margin-bottom: 64px;
+        }
+
+        .hero-image {
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(33, 25, 18, 0.1);
+            border-radius: 3px;
+            box-shadow: var(--shadow);
+            background: #d8cfb8;
+        }
+
+        .hero-image img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hero-image::after {
+            display: none;
+        }
+
+        .hero-copy {
+            max-width: 52ch;
+            margin: 32px 0 0;
+            color: var(--ink-soft);
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        .hero-copy strong {
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .form {
+            display: grid;
+            gap: 80px;
+        }
+
+        .section {
+            scroll-margin-top: 88px;
         }
 
         .section-header {
-            padding: 20px 24px;
-            background: #fff;
-            cursor: pointer;
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            transition: background 0.2s;
-            border-bottom: 1px solid #f0f0f0;
+            gap: 20px;
+            align-items: baseline;
+            margin-bottom: 32px;
         }
 
-        .section-header:hover {
-            background: #fafafa;
-        }
-
-        .section-header.active {
-            background: #fafafa;
+        .section-num {
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 15px;
+            font-variant-numeric: tabular-nums;
         }
 
         .section-title {
-            font-size: 16px;
+            margin: 0;
+            color: var(--ink);
+            font-size: 22px;
             font-weight: 600;
-            color: #1a1a1a;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
         }
 
-        .section-title .num {
-            display: inline-block;
-            width: 24px;
-            height: 24px;
-            background: #FFD93D;
-            color: #333;
-            border-radius: 50%;
-            text-align: center;
-            line-height: 24px;
-            font-size: 12px;
-            margin-right: 10px;
+        .section-hint {
+            margin: 6px 0 0;
+            color: var(--muted-fg);
+            font-size: 13px;
+            line-height: 1.7;
         }
 
-        .section-arrow {
-            font-size: 12px;
-            color: #999;
-            transition: transform 0.3s;
+        .fields {
+            display: grid;
+            gap: 32px;
         }
 
-        .section-header.active .section-arrow {
-            transform: rotate(180deg);
+        .two-col {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px;
         }
 
-        .section-body {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-
-        .section-body.open {
-            max-height: 2000px;
-        }
-
-        .section-content {
-            padding: 24px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group:last-child {
-            margin-bottom: 0;
-        }
-
-        label {
-            display: block;
-            font-size: 14px;
-            font-weight: 500;
-            color: #333;
-            margin-bottom: 8px;
-        }
-
-        label .required {
-            color: #e74c3c;
-            margin-left: 2px;
-        }
-
-        input[type="text"],
-        select,
-        textarea {
-            width: 100%;
-            padding: 12px 16px;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            font-size: 14px;
-            transition: border-color 0.2s;
-            font-family: inherit;
-        }
-
-        input[type="text"]:focus,
-        select:focus,
-        textarea:focus {
-            outline: none;
-            border-color: #333;
-        }
-
-        textarea {
-            resize: vertical;
-            min-height: 80px;
-        }
-
-        .checkbox-group,
-        .radio-group {
-            display: flex;
-            flex-wrap: wrap;
+        .field {
+            display: grid;
             gap: 10px;
         }
 
-        .checkbox-item,
-        .radio-item {
-            position: relative;
+        .field-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            align-items: baseline;
         }
 
-        .checkbox-item input,
-        .radio-item input {
-            position: absolute;
-            opacity: 0;
-        }
-
-        .checkbox-item label,
-        .radio-item label {
-            display: inline-block;
-            padding: 8px 16px;
-            background: #f5f5f5;
-            border-radius: 20px;
+        .field-label {
+            color: var(--ink);
             font-size: 13px;
+            font-weight: 500;
+        }
+
+        .field-hint {
+            color: var(--muted-fg);
+            font-size: 11px;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            padding: 7px 14px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--surface);
+            color: var(--ink-soft);
+            font-size: 13px;
+            line-height: 1;
             cursor: pointer;
-            transition: all 0.2s;
-            margin-bottom: 0;
-            border: 1px solid transparent;
+            transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .checkbox-item input:checked + label,
-        .radio-item input:checked + label {
-            background: #FFD93D;
-            color: #333;
+        .chip:hover {
+            border-color: rgba(232, 145, 0, 0.52);
+            color: var(--ink);
         }
 
-        .checkbox-item label:hover,
-        .radio-item label:hover {
-            background: #e8e8e8;
+        .chip.active {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #fff;
+            box-shadow: 0 8px 18px rgba(232, 145, 0, 0.16);
         }
 
-        .checkbox-item input:checked + label:hover {
-            background: #444;
+        .text-input {
+            width: 100%;
+            padding: 9px 0;
+            border: 0;
+            border-bottom: 1px solid var(--border);
+            outline: 0;
+            background: transparent;
+            color: var(--ink);
+            font-size: 14px;
+            transition: border-color 0.2s ease;
+        }
+
+        .text-input:focus {
+            border-color: var(--accent);
+        }
+
+        .textarea {
+            width: 100%;
+            min-height: 96px;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            outline: 0;
+            resize: vertical;
+            background: rgba(241, 237, 229, 0.52);
+            color: var(--ink);
+            font-size: 14px;
+            line-height: 1.6;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .textarea:focus {
+            border-color: var(--accent);
+            background: var(--surface);
+        }
+
+        ::placeholder {
+            color: var(--muted-fg);
+        }
+
+        .conditional {
+            display: none;
+            margin-top: 4px;
+        }
+
+        .conditional.open {
+            display: block;
+        }
+
+        .submit-area {
+            display: grid;
+            gap: 16px;
+            padding-top: 16px;
         }
 
         .submit-btn {
             width: 100%;
             padding: 16px;
-            background: #FFD93D;
-            color: #333;
-            border: none;
-            border-radius: 10px;
-            font-size: 16px;
-            font-weight: 600;
+            border-radius: 18px;
+            background: var(--ink);
+            color: var(--paper);
+            font-size: 15px;
+            font-weight: 500;
             cursor: pointer;
-            transition: all 0.2s;
-            margin-top: 24px;
-            box-shadow: 0 4px 12px rgba(255, 217, 61, 0.4);
+            box-shadow: 0 14px 28px rgba(33, 25, 18, 0.08);
+            transition: background 0.25s ease, transform 0.15s ease, opacity 0.2s ease;
         }
 
         .submit-btn:hover {
-            background: #FFE066;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(255, 217, 61, 0.5);
+            background: var(--accent);
+        }
+
+        .submit-btn:active {
+            transform: scale(0.99);
         }
 
         .submit-btn:disabled {
-            background: #E5D9B6;
-            color: #999;
-            cursor: not-allowed;
-            box-shadow: none;
-            transform: none;
+            cursor: wait;
+            opacity: 0.62;
         }
 
-        .loading {
+        .submit-hint {
+            margin: 0;
+            color: var(--muted-fg);
+            font-family: var(--font-mono);
+            font-size: 11px;
             text-align: center;
-            padding: 60px 20px;
         }
 
-        .loading-spinner {
-            width: 40px;
-            height: 40px;
-            border: 3px solid #FFF9E6;
-            border-top-color: #FFD93D;
+        .error-box {
+            display: none;
+            padding: 12px 16px;
+            border: 1px solid rgba(179, 58, 46, 0.2);
+            border-radius: 10px;
+            background: rgba(179, 58, 46, 0.05);
+            color: var(--destructive);
+            font-size: 13px;
+        }
+
+        .error-box.open {
+            display: block;
+        }
+
+        .output {
+            scroll-margin-top: 96px;
+        }
+
+        .loading-panel,
+        .report-panel {
+            margin-top: 96px;
+            padding-top: 64px;
+            border-top: 1px solid var(--border);
+        }
+
+        .loading-panel {
+            display: none;
+        }
+
+        .loading-panel.open {
+            display: block;
+        }
+
+        .eyebrow {
+            margin-bottom: 16px;
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .display-title {
+            margin: 0 0 16px;
+            font-family: var(--font-display);
+            font-size: 32px;
+            font-style: italic;
+            font-weight: 600;
+            line-height: 1.25;
+            letter-spacing: -0.02em;
+        }
+
+        .loading-text {
+            max-width: 48ch;
+            margin: 0 0 32px;
+            color: var(--ink-soft);
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        .steps {
+            display: grid;
+            gap: 12px;
+        }
+
+        .step {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            color: var(--ink-soft);
+            font-size: 13px;
+        }
+
+        .pulse {
+            width: 8px;
+            height: 8px;
             border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin: 0 auto 20px;
+            background: var(--accent);
+            animation: pulse 1.6s ease-in-out infinite;
         }
 
-        @keyframes spin {
-            to { transform: rotate(360deg); }
+        .step:nth-child(2) .pulse { animation-delay: 0.2s; }
+        .step:nth-child(3) .pulse { animation-delay: 0.4s; }
+        .step:nth-child(4) .pulse { animation-delay: 0.6s; }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 0.25;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.4);
+            }
         }
 
-        .result {
-            background: #fff;
-            border-radius: 12px;
-            padding: 32px;
-            margin-top: 24px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        .report-panel[hidden] {
+            display: none;
         }
 
-        .result h2 {
-            font-size: 20px;
-            margin-bottom: 20px;
+        .report-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 24px;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
         }
 
-        .result-content {
-            line-height: 1.8;
-        }
-
-        .result-content h3 {
-            font-size: 16px;
-            margin: 24px 0 12px;
-            color: #1a1a1a;
-        }
-
-        .result-content p {
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
             margin-bottom: 12px;
-            color: #444;
         }
 
-        .error {
-            color: #e74c3c;
+        .source-popover {
+            position: relative;
+            max-width: 100%;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 10px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--muted);
+            color: var(--ink-soft);
+            font-family: var(--font-mono);
+            font-size: 11px;
+            white-space: nowrap;
+            cursor: default;
+        }
+
+        .badge.success {
+            border-color: rgba(77, 154, 107, 0.22);
+            background: rgba(77, 154, 107, 0.05);
+            color: var(--ink);
+        }
+
+        .badge-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--muted-fg);
+        }
+
+        .badge.success .badge-dot {
+            background: var(--success);
+        }
+
+        .source-toggle {
+            cursor: pointer;
+        }
+
+        .source-toggle:hover,
+        .source-toggle[aria-expanded="true"] {
+            border-color: rgba(232, 145, 0, 0.4);
+            background: rgba(232, 145, 0, 0.08);
+        }
+
+        .source-detail {
+            width: min(520px, calc(100vw - 48px));
+            position: absolute;
+            z-index: 20;
+            left: 0;
+            top: calc(100% + 8px);
+            margin-top: 8px;
+            padding: 12px 14px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+            box-shadow: 0 16px 36px -28px rgba(0, 0, 0, 0.45);
+            color: var(--ink-soft);
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .source-detail[hidden] {
+            display: none;
+        }
+
+        .source-detail strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .source-jobs {
+            display: grid;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .source-job {
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+        }
+
+        .source-job-title {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .source-job-meta {
+            margin-top: 2px;
+            color: var(--muted-fg);
+        }
+
+        .report-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .small-btn {
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: transparent;
+            color: var(--ink-soft);
+            font-family: var(--font-mono);
+            font-size: 12px;
+            cursor: pointer;
+            transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .small-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .small-btn.dark {
+            border-color: var(--ink);
+            background: var(--ink);
+            color: var(--paper);
+        }
+
+        .small-btn.dark:hover {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .report-prose {
+            color: var(--ink);
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        .report-prose h1,
+        .report-prose h2 {
+            font-family: var(--font-display);
+            font-style: italic;
+            letter-spacing: -0.02em;
+        }
+
+        .report-prose h1 {
+            margin: 40px 0 16px;
+            font-size: 32px;
+            line-height: 1.2;
+        }
+
+        .report-prose h2 {
+            margin: 36px 0 12px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 24px;
+            line-height: 1.3;
+        }
+
+        .report-prose h3 {
+            margin: 28px 0 8px;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .report-prose h4 {
+            margin: 20px 0 6px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .report-prose p {
+            margin: 12px 0;
+            color: var(--ink-soft);
+        }
+
+        .report-prose ul,
+        .report-prose ol {
+            margin: 12px 0 16px;
+            padding-left: 20px;
+            color: var(--ink-soft);
+        }
+
+        .report-prose li {
+            margin: 6px 0;
+        }
+
+        .report-prose li::marker {
+            color: var(--accent);
+        }
+
+        .report-prose strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .report-prose .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 18px 0 24px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+        }
+
+        .report-prose table {
+            width: 100%;
+            min-width: 560px;
+            border-collapse: collapse;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .report-prose th,
+        .report-prose td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .report-prose th {
+            color: var(--ink);
+            background: rgba(241, 237, 229, 0.64);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .report-prose td {
+            color: var(--ink-soft);
+        }
+
+        .report-prose tr:last-child td {
+            border-bottom: 0;
+        }
+
+        .report-prose a {
+            color: var(--accent);
+            font-weight: 500;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(232, 145, 0, 0.36);
+        }
+
+        .report-prose a:hover {
+            border-bottom-color: var(--accent);
+        }
+
+        .report-prose hr {
+            margin: 36px 0;
+            border: 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .reset-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 64px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        .reset-row p {
+            margin: 0;
+            color: var(--muted-fg);
+            font-size: 13px;
+        }
+
+        .footer {
+            margin-top: 128px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+            color: var(--muted-fg);
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.08em;
             text-align: center;
-            padding: 20px;
         }
 
-        @media (max-width: 480px) {
-            .container {
-                padding: 20px 16px;
+        @media (max-width: 680px) {
+            .nav-inner {
+                padding: 0 18px;
             }
 
-            .header h1 {
-                font-size: 24px;
+            .brand-name {
+                max-width: 190px;
             }
 
-            .section-content {
-                padding: 20px 16px;
+            .progress-track {
+                width: 56px;
+            }
+
+            .page {
+                padding: 48px 20px 52px;
+            }
+
+            .hero-image img {
+                height: auto;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+
+            .form {
+                gap: 64px;
+            }
+
+            .report-head {
+                align-items: flex-start;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>🐥 当一个文科生决定转行</h1>
-            <p>不用准备好了再出发 ✨</p>
+    <nav class="nav">
+        <div class="nav-inner">
+            <div class="brand">
+                <div class="brand-mark">文</div>
+                <div class="brand-name">当一个文科生决定转行</div>
+            </div>
+            <div class="progress" aria-label="填写进度">
+                <span id="progressText">0%</span>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
         </div>
+    </nav>
 
-        <form id="careerForm">
-            <!-- 区块1：基本信息 -->
-            <div class="form-section">
-                <div class="section-header active" onclick="toggleSection(this)">
-                    <div class="section-title">
-                        <span class="num">1</span>📝 基本信息
-                    </div>
-                    <span class="section-arrow">▼</span>
-                </div>
-                <div class="section-body open">
-                    <div class="section-content">
-                        <div class="form-group">
-                            <label>专业 <span class="required">*</span></label>
-                            <select name="major" required>
-                                <option value="">请选择</option>
-                                <option value="中文">中文/汉语言文学</option>
-                                <option value="历史">历史学</option>
-                                <option value="哲学">哲学</option>
-                                <option value="英语">英语/外语</option>
-                                <option value="教育">教育学</option>
-                                <option value="社会学">社会学</option>
-                                <option value="新闻传播">新闻传播</option>
-                                <option value="法学">法学</option>
-                                <option value="其他">其他</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label>学历 <span class="required">*</span></label>
-                            <div class="radio-group">
-                                <div class="radio-item">
-                                    <input type="radio" name="degree" id="deg1" value="本科" checked>
-                                    <label for="deg1">本科</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="degree" id="deg2" value="硕士">
-                                    <label for="deg2">硕士</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="degree" id="deg3" value="博士">
-                                    <label for="deg3">博士</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label>当前状态 <span class="required">*</span></label>
-                            <div class="radio-group">
-                                <div class="radio-item">
-                                    <input type="radio" name="status" id="st1" value="在校生" checked>
-                                    <label for="st1">在校生</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="status" id="st2" value="应届生">
-                                    <label for="st2">应届生</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="status" id="st3" value="在职1年内">
-                                    <label for="st3">在职1年内</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="status" id="st4" value="在职1-3年">
-                                    <label for="st4">在职1-3年</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="status" id="st5" value="在职3年+">
-                                    <label for="st5">在职3年+</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label>目标城市（可多选） <span class="required">*</span></label>
-                            <div class="checkbox-group">
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city1" value="北京">
-                                    <label for="city1">北京</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city2" value="上海">
-                                    <label for="city2">上海</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city3" value="广州">
-                                    <label for="city3">广州</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city4" value="深圳">
-                                    <label for="city4">深圳</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city5" value="杭州">
-                                    <label for="city5">杭州</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city6" value="成都">
-                                    <label for="city6">成都</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="cities" id="city7" value="其他">
-                                    <label for="city7">其他</label>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <main class="page">
+        <header class="hero">
+            <div class="hero-image">
+                <img src="assets/hero-title.png" alt="不用准备好了，再出发。">
             </div>
+            <p class="hero-copy">
+                请先允许我了解你——你是谁、你拥有什么、你想去哪里。<br><br>
+                我会结合<strong>真实招聘数据</strong>，为你生成两份转行规划：<br><br>
+                有稳扎稳打的<strong>近岸路径</strong>，也有挑战与成长并存的<strong>远航路径</strong>。<br><br>
+                选择、出发，直至到达。
+            </p>
+        </header>
 
-            <!-- 区块2：技能与经历 -->
-            <div class="form-section">
-                <div class="section-header" onclick="toggleSection(this)">
-                    <div class="section-title">
-                        <span class="num">2</span>💪 技能与经历
+        <form id="careerForm" class="form">
+            <section class="section" id="who">
+                <div class="section-header">
+                    <span class="section-num">01</span>
+                    <div>
+                        <h2 class="section-title">你是谁？</h2>
+                        <p class="section-hint">你不是一张空白简历，也不是一个标准答案</p>
                     </div>
-                    <span class="section-arrow">▼</span>
                 </div>
-                <div class="section-body">
-                    <div class="section-content">
-                        <div class="form-group">
-                            <label>实习/工作经历</label>
-                            <textarea name="experience" placeholder="简单描述你的经历，如：曾在某公众号实习，负责排版和选题"></textarea>
-                        </div>
 
-                        <div class="form-group">
-                            <label>自评核心技能（可多选） <span class="required">*</span></label>
-                            <div class="checkbox-group">
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk1" value="写作">
-                                    <label for="sk1">写作</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk2" value="沟通表达">
-                                    <label for="sk2">沟通表达</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk3" value="数据分析">
-                                    <label for="sk3">数据分析</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk4" value="设计审美">
-                                    <label for="sk4">设计审美</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk5" value="项目管理">
-                                    <label for="sk5">项目管理</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk6" value="演讲展示">
-                                    <label for="sk6">演讲展示</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk7" value="用户洞察">
-                                    <label for="sk7">用户洞察</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="skills" id="sk8" value="创意策划">
-                                    <label for="sk8">创意策划</label>
-                                </div>
+                <div class="fields">
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">你的专业</label>
+                        </div>
+                        <div class="chips" data-group="major" data-type="radio">
+                            <button class="chip" type="button" data-value="中文 / 汉语言文学">中文 / 汉语言文学</button>
+                            <button class="chip" type="button" data-value="历史学">历史学</button>
+                            <button class="chip" type="button" data-value="哲学">哲学</button>
+                            <button class="chip" type="button" data-value="英语 / 外语">英语 / 外语</button>
+                            <button class="chip" type="button" data-value="教育学">教育学</button>
+                            <button class="chip" type="button" data-value="社会学">社会学</button>
+                            <button class="chip" type="button" data-value="新闻传播">新闻传播</button>
+                            <button class="chip" type="button" data-value="法学">法学</button>
+                            <button class="chip" type="button" data-value="其他" data-toggle="majorOther">其他</button>
+                        </div>
+                        <div class="conditional" id="majorOther">
+                            <input class="text-input" name="major_other" type="text" placeholder="请输入你的专业，如：市场营销、行政管理">
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="field">
+                            <div class="field-head">
+                                <label class="field-label">学历</label>
+                            </div>
+                            <div class="chips" data-group="degree" data-type="radio">
+                                <button class="chip active" type="button" data-value="本科">本科</button>
+                                <button class="chip" type="button" data-value="硕士">硕士</button>
+                                <button class="chip" type="button" data-value="博士">博士</button>
                             </div>
                         </div>
 
-                        <div class="form-group">
-                            <label>工具掌握（可多选）</label>
-                            <div class="checkbox-group">
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool1" value="Office">
-                                    <label for="tool1">Office</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool2" value="PS">
-                                    <label for="tool2">PS</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool3" value="PR">
-                                    <label for="tool3">PR</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool4" value="Python">
-                                    <label for="tool4">Python</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool5" value="SQL">
-                                    <label for="tool5">SQL</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool6" value="Figma">
-                                    <label for="tool6">Figma</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="tools" id="tool7" value="剪映">
-                                    <label for="tool7">剪映</label>
-                                </div>
+                        <div class="field">
+                            <div class="field-head">
+                                <label class="field-label">当前状态</label>
+                            </div>
+                            <div class="chips" data-group="status" data-type="radio">
+                                <button class="chip active" type="button" data-value="在校生">在校生</button>
+                                <button class="chip" type="button" data-value="应届生">应届生</button>
+                                <button class="chip" type="button" data-value="在职1年内">在职 1 年内</button>
+                                <button class="chip" type="button" data-value="在职1-3年">在职 1-3 年</button>
+                                <button class="chip" type="button" data-value="在职3年+">在职 3 年+</button>
                             </div>
                         </div>
+                    </div>
 
-                        <div class="form-group">
-                            <label>作品/成果</label>
-                            <textarea name="portfolio" placeholder="如：个人小红书账号500粉丝、发表的文章链接、组织的活动等"></textarea>
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">目标城市</label>
+                            <span class="field-hint">可多选</span>
+                        </div>
+                        <div class="chips" data-group="cities" data-type="checkbox">
+                            <button class="chip" type="button" data-value="北京">北京</button>
+                            <button class="chip" type="button" data-value="上海">上海</button>
+                            <button class="chip" type="button" data-value="广州">广州</button>
+                            <button class="chip" type="button" data-value="深圳">深圳</button>
+                            <button class="chip" type="button" data-value="杭州">杭州</button>
+                            <button class="chip" type="button" data-value="成都">成都</button>
+                            <button class="chip" type="button" data-value="武汉">武汉</button>
+                            <button class="chip" type="button" data-value="其他">其他</button>
                         </div>
                     </div>
                 </div>
+            </section>
+
+            <section class="section" id="have">
+                <div class="section-header">
+                    <span class="section-num">02</span>
+                    <div>
+                        <h2 class="section-title">你拥有什么？</h2>
+                        <p class="section-hint">那些看似不相关的经历，也可能是新的入口</p>
+                    </div>
+                </div>
+
+                <div class="fields">
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label" for="experience">实习 / 工作经历</label>
+                            <span class="field-hint">选填</span>
+                        </div>
+                        <textarea id="experience" class="textarea" name="experience" rows="3" placeholder="简单描述你的经历，如：曾在某公众号实习，负责排版和选题"></textarea>
+                    </div>
+
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">自评核心技能</label>
+                            <span class="field-hint">可多选 + 自由补充</span>
+                        </div>
+                        <div class="chips" data-group="skills" data-type="checkbox">
+                            <button class="chip" type="button" data-value="写作">写作</button>
+                            <button class="chip" type="button" data-value="沟通表达">沟通表达</button>
+                            <button class="chip" type="button" data-value="数据分析">数据分析</button>
+                            <button class="chip" type="button" data-value="设计审美">设计审美</button>
+                            <button class="chip" type="button" data-value="项目管理">项目管理</button>
+                            <button class="chip" type="button" data-value="演讲展示">演讲展示</button>
+                            <button class="chip" type="button" data-value="用户洞察">用户洞察</button>
+                            <button class="chip" type="button" data-value="创意策划">创意策划</button>
+                        </div>
+                        <input class="text-input" name="skills_other" type="text" placeholder="其他技能（用逗号分隔，如：短视频剪辑, 英语口译）">
+                    </div>
+
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">工具掌握</label>
+                            <span class="field-hint">选填</span>
+                        </div>
+                        <div class="chips" data-group="tools" data-type="checkbox">
+                            <button class="chip" type="button" data-value="Office">Office</button>
+                            <button class="chip" type="button" data-value="PS">PS</button>
+                            <button class="chip" type="button" data-value="PR">PR</button>
+                            <button class="chip" type="button" data-value="Python">Python</button>
+                            <button class="chip" type="button" data-value="SQL">SQL</button>
+                            <button class="chip" type="button" data-value="Figma">Figma</button>
+                            <button class="chip" type="button" data-value="剪映">剪映</button>
+                            <button class="chip" type="button" data-value="飞书/钉钉">飞书 / 钉钉</button>
+                            <button class="chip" type="button" data-value="公众号编辑器">公众号编辑器</button>
+                            <button class="chip" type="button" data-value="其他">其他</button>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label" for="portfolio">作品 / 成果</label>
+                            <span class="field-hint">选填</span>
+                        </div>
+                        <textarea id="portfolio" class="textarea" name="portfolio" rows="3" placeholder="如：个人小红书账号 500 粉丝、发表的文章链接、组织的活动等"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="where">
+                <div class="section-header">
+                    <span class="section-num">03</span>
+                    <div>
+                        <h2 class="section-title">你想去哪里？</h2>
+                        <p class="section-hint">把模糊的向往，变成可以开始的方向</p>
+                    </div>
+                </div>
+
+                <div class="fields">
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">感兴趣的方向</label>
+                            <span class="field-hint">可多选</span>
+                        </div>
+                        <div class="chips" data-group="interests" data-type="checkbox">
+                            <button class="chip" type="button" data-value="产品经理">产品经理</button>
+                            <button class="chip" type="button" data-value="用户运营">用户运营</button>
+                            <button class="chip" type="button" data-value="内容运营">内容运营</button>
+                            <button class="chip" type="button" data-value="市场策划">市场策划</button>
+                            <button class="chip" type="button" data-value="品牌公关">品牌公关</button>
+                            <button class="chip" type="button" data-value="HR">HR</button>
+                            <button class="chip" type="button" data-value="数据分析">数据分析</button>
+                            <button class="chip" type="button" data-value="内容创作">内容创作</button>
+                            <button class="chip" type="button" data-value="用户研究">用户研究</button>
+                            <button class="chip" type="button" data-value="其他" data-toggle="interestsOther">其他</button>
+                        </div>
+                        <div class="conditional" id="interestsOther">
+                            <input class="text-input" name="interests_other" type="text" placeholder="其他方向（用逗号分隔，如：跨境电商运营, 用户研究）">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label" for="target_job">目标岗位关键词</label>
+                            <span class="field-hint">不填则由系统推荐</span>
+                        </div>
+                        <input id="target_job" class="text-input" name="target_job" type="text" placeholder="如：用户运营、品牌策划">
+                    </div>
+
+                    <div class="field">
+                        <div class="field-head">
+                            <label class="field-label">可接受的学习投入</label>
+                        </div>
+                        <div class="chips" data-group="study_months" data-type="radio">
+                            <button class="chip active" type="button" data-value="3个月">3个月</button>
+                            <button class="chip" type="button" data-value="6个月">6个月</button>
+                            <button class="chip" type="button" data-value="1年">1年</button>
+                            <button class="chip" type="button" data-value="自定义" data-toggle="studyOther">自定义</button>
+                        </div>
+                        <div class="conditional" id="studyOther">
+                            <input class="text-input" name="study_custom" type="text" placeholder="如：1年半、2年、边工作边学">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="submit-area">
+                <div class="error-box" id="errorBox"></div>
+                <button class="submit-btn" id="submitBtn" type="submit">生成我的转行规划 →</button>
+                <p class="submit-hint">大约 30–60 秒 · 基于真实招聘数据 + LLM 生成</p>
             </div>
-
-            <!-- 区块3：转行意向 -->
-            <div class="form-section">
-                <div class="section-header" onclick="toggleSection(this)">
-                    <div class="section-title">
-                        <span class="num">3</span>🎯 转行意向
-                    </div>
-                    <span class="section-arrow">▼</span>
-                </div>
-                <div class="section-body">
-                    <div class="section-content">
-                        <div class="form-group">
-                            <label>感兴趣的方向（可多选） <span class="required">*</span></label>
-                            <div class="checkbox-group">
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int1" value="产品经理">
-                                    <label for="int1">产品经理</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int2" value="用户运营">
-                                    <label for="int2">用户运营</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int3" value="内容运营">
-                                    <label for="int3">内容运营</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int4" value="市场策划">
-                                    <label for="int4">市场策划</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int5" value="品牌公关">
-                                    <label for="int5">品牌公关</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int6" value="HR">
-                                    <label for="int6">HR</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int7" value="数据分析">
-                                    <label for="int7">数据分析</label>
-                                </div>
-                                <div class="checkbox-item">
-                                    <input type="checkbox" name="interests" id="int8" value="内容创作">
-                                    <label for="int8">内容创作</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label>目标岗位关键词</label>
-                            <input type="text" name="target_job" placeholder="如：用户运营、品牌策划（不填则由系统推荐）">
-                        </div>
-
-                        <div class="form-group">
-                            <label>可接受的学习投入 <span class="required">*</span></label>
-                            <div class="radio-group">
-                                <div class="radio-item">
-                                    <input type="radio" name="study_months" id="sm1" value="3个月" checked>
-                                    <label for="sm1">3个月</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="study_months" id="sm2" value="6个月">
-                                    <label for="sm2">6个月</label>
-                                </div>
-                                <div class="radio-item">
-                                    <input type="radio" name="study_months" id="sm3" value="1年">
-                                    <label for="sm3">1年</label>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <button type="submit" class="submit-btn">🚀 生成我的转行规划</button>
         </form>
 
-        <div id="result" style="display: none;"></div>
-    </div>
+        <div class="output" id="output">
+            <section class="loading-panel" id="loadingPanel">
+                <div class="eyebrow">GENERATING · 请稍候</div>
+                <h2 class="display-title">正在为你阅读招聘市场</h2>
+                <p class="loading-text">分析目标岗位的真实招聘数据，比对你的背景与技能，构建近岸路径与远航路径。大约 30–60 秒，值得等待。</p>
+                <div class="steps">
+                    <div class="step"><span class="pulse"></span><span>读取真实招聘数据</span></div>
+                    <div class="step"><span class="pulse"></span><span>比对你的技能画像</span></div>
+                    <div class="step"><span class="pulse"></span><span>生成近岸路径 / 远航路径</span></div>
+                    <div class="step"><span class="pulse"></span><span>整理行动清单</span></div>
+                </div>
+            </section>
+
+            <section class="report-panel" id="reportPanel" hidden>
+                <div class="report-head">
+                    <div>
+                        <div class="badges" id="badges"></div>
+                        <h2 class="display-title">你的双轨转行规划</h2>
+                    </div>
+                    <div class="report-actions">
+                        <button class="small-btn" type="button" id="copyBtn">复制</button>
+                        <button class="small-btn dark" type="button" id="downloadBtn">下载 .md</button>
+                    </div>
+                </div>
+                <article class="report-prose" id="reportContent"></article>
+                <div class="reset-row">
+                    <p>想调整信息重新生成？可以修改上方表单，或全部清空重来。</p>
+                    <button class="small-btn" type="button" id="resetBtn">清空并重新填写</button>
+                </div>
+            </section>
+        </div>
+
+        <footer class="footer">© 当一个文科生决定转行 · A CAREER COMPANION</footer>
+    </main>
 
     <script>
-        // 折叠展开
-        function toggleSection(header) {
-            const body = header.nextElementSibling;
-            const isOpen = body.classList.contains('open');
+        const state = {
+            major: "",
+            degree: "本科",
+            status: "在校生",
+            cities: [],
+            skills: [],
+            tools: [],
+            interests: [],
+            study_months: "3个月",
+            report: ""
+        };
 
-            // 关闭所有
-            document.querySelectorAll('.section-body').forEach(b => b.classList.remove('open'));
-            document.querySelectorAll('.section-header').forEach(h => h.classList.remove('active'));
+        const form = document.getElementById("careerForm");
+        const progressText = document.getElementById("progressText");
+        const progressFill = document.getElementById("progressFill");
+        const errorBox = document.getElementById("errorBox");
+        const submitBtn = document.getElementById("submitBtn");
+        const loadingPanel = document.getElementById("loadingPanel");
+        const reportPanel = document.getElementById("reportPanel");
+        const reportContent = document.getElementById("reportContent");
+        const badges = document.getElementById("badges");
+        const output = document.getElementById("output");
 
-            // 打开当前（如果之前是关闭的）
-            if (!isOpen) {
-                body.classList.add('open');
-                header.classList.add('active');
-            }
+        function splitFree(input) {
+            return (input || "").split(/[,，、;；\n]/).map((item) => item.trim()).filter(Boolean);
         }
 
-        // 表单提交
-        document.getElementById('careerForm').addEventListener('submit', async (e) => {
-            e.preventDefault();
+        function dedupe(items) {
+            return [...new Set(items.map((item) => String(item).trim()).filter(Boolean))];
+        }
 
-            const formData = new FormData(e.target);
-            const data = {
-                major: formData.get('major'),
-                degree: formData.get('degree'),
-                status: formData.get('status'),
-                cities: formData.getAll('cities'),
-                experience: formData.get('experience') || '',
-                skills: formData.getAll('skills'),
-                tools: formData.getAll('tools'),
-                portfolio: formData.get('portfolio') || '',
-                interests: formData.getAll('interests'),
-                target_job: formData.get('target_job') || '',
-                study_months: formData.get('study_months')
+        function setGroupValue(group, value, type, chip) {
+            if (type === "radio") {
+                state[group] = value;
+                document.querySelectorAll(`[data-group="${group}"] .chip`).forEach((btn) => btn.classList.remove("active"));
+                chip.classList.add("active");
+            } else {
+                const current = state[group];
+                if (current.includes(value)) {
+                    state[group] = current.filter((item) => item !== value);
+                    chip.classList.remove("active");
+                } else {
+                    state[group] = [...current, value];
+                    chip.classList.add("active");
+                }
+            }
+            syncConditionals();
+            updateProgress();
+        }
+
+        function syncConditionals() {
+            document.querySelectorAll(".conditional").forEach((el) => el.classList.remove("open"));
+            document.querySelectorAll(".chip.active[data-toggle]").forEach((chip) => {
+                const target = document.getElementById(chip.dataset.toggle);
+                if (target) target.classList.add("open");
+            });
+        }
+
+        function updateProgress() {
+            const elements = form.elements;
+            const filled = [
+                Boolean(state.major),
+                state.cities.length > 0,
+                state.interests.length > 0,
+                state.skills.length > 0 || Boolean(elements.skills_other.value.trim()),
+                Boolean(elements.experience.value.trim() || elements.portfolio.value.trim() || state.tools.length > 0)
+            ].filter(Boolean).length;
+            const percent = Math.min(100, Math.round((filled / 5) * 100));
+            progressText.textContent = `${percent}%`;
+            progressFill.style.width = `${percent}%`;
+        }
+
+        function showError(message) {
+            errorBox.textContent = message;
+            errorBox.classList.add("open");
+        }
+
+        function clearError() {
+            errorBox.textContent = "";
+            errorBox.classList.remove("open");
+        }
+
+        function buildPayload() {
+            const elements = form.elements;
+            const major = state.major === "其他" ? elements.major_other.value.trim() : state.major;
+            const interests = dedupe([
+                ...state.interests.filter((item) => item !== "其他"),
+                ...splitFree(elements.interests_other?.value || "")
+            ]);
+            const skills = dedupe([...state.skills, ...splitFree(elements.skills_other.value)]);
+            const study = state.study_months === "自定义" ? elements.study_custom.value.trim() : state.study_months;
+
+            return {
+                major,
+                degree: state.degree,
+                status: state.status,
+                cities: state.cities.filter((item) => item !== "其他"),
+                experience: elements.experience.value.trim(),
+                skills,
+                tools: state.tools.filter((item) => item !== "其他"),
+                portfolio: elements.portfolio.value.trim(),
+                interests,
+                target_job: elements.target_job.value.trim(),
+                study_months: study
             };
+        }
 
-            // 验证必填
-            if (!data.major || data.cities.length === 0 || data.skills.length === 0 || data.interests.length === 0) {
-                alert('请填写所有必填项');
+        function validate(payload) {
+            if (!payload.major) return "请选择或填写你的专业";
+            if (payload.cities.length === 0) return "请至少选择一个目标城市";
+            if (payload.interests.length === 0) return "请至少选择一个感兴趣方向";
+            if (!payload.study_months) return "请填写自定义学习投入时长";
+            return "";
+        }
+
+        function escapeHtml(text) {
+            return String(text || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        function inlineMarkdown(text) {
+            return escapeHtml(text)
+                .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
+                .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+                .replace(/`([^`]+)`/g, "<code>$1</code>");
+        }
+
+        function markdownToHtml(markdown) {
+            const lines = String(markdown || "").split(/\r?\n/);
+            let html = "";
+            let inList = false;
+            let inOrdered = false;
+
+            function closeLists() {
+                if (inList) html += "</ul>";
+                if (inOrdered) html += "</ol>";
+                inList = false;
+                inOrdered = false;
+            }
+
+            function isTableSeparator(value) {
+                return /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(value);
+            }
+
+            function isTableRow(value) {
+                return value.includes("|") && /^\|?.+\|.+\|?$/.test(value);
+            }
+
+            function splitTableRow(value) {
+                return value
+                    .replace(/^\|/, "")
+                    .replace(/\|$/, "")
+                    .split("|")
+                    .map((cell) => cell.trim());
+            }
+
+            function renderTable(startIndex) {
+                const headers = splitTableRow(lines[startIndex].trim());
+                let cursor = startIndex + 2;
+                let rows = [];
+                while (cursor < lines.length && isTableRow(lines[cursor].trim())) {
+                    rows.push(splitTableRow(lines[cursor].trim()));
+                    cursor += 1;
+                }
+                const headHtml = headers.map((cell) => `<th>${inlineMarkdown(cell)}</th>`).join("");
+                const bodyHtml = rows.map((row) => {
+                    const cells = headers.map((_, index) => `<td>${inlineMarkdown(row[index] || "")}</td>`).join("");
+                    return `<tr>${cells}</tr>`;
+                }).join("");
+                html += `<div class="table-wrap"><table><thead><tr>${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table></div>`;
+                return cursor;
+            }
+
+            for (let i = 0; i < lines.length; i += 1) {
+                const raw = lines[i];
+                const line = raw.trim();
+                if (!line) {
+                    closeLists();
+                    continue;
+                }
+                if (isTableRow(line) && i + 1 < lines.length && isTableSeparator(lines[i + 1].trim())) {
+                    closeLists();
+                    i = renderTable(i) - 1;
+                } else if (/^-{3,}$/.test(line)) {
+                    closeLists();
+                    html += "<hr>";
+                } else if (line.startsWith("### ")) {
+                    closeLists();
+                    html += `<h3>${inlineMarkdown(line.slice(4))}</h3>`;
+                } else if (line.startsWith("## ")) {
+                    closeLists();
+                    html += `<h2>${inlineMarkdown(line.slice(3))}</h2>`;
+                } else if (line.startsWith("# ")) {
+                    closeLists();
+                    html += `<h1>${inlineMarkdown(line.slice(2))}</h1>`;
+                } else if (/^- /.test(line)) {
+                    if (inOrdered) {
+                        html += "</ol>";
+                        inOrdered = false;
+                    }
+                    if (!inList) {
+                        html += "<ul>";
+                        inList = true;
+                    }
+                    html += `<li>${inlineMarkdown(line.slice(2))}</li>`;
+                } else if (/^\d+\.\s/.test(line)) {
+                    if (inList) {
+                        html += "</ul>";
+                        inList = false;
+                    }
+                    if (!inOrdered) {
+                        html += "<ol>";
+                        inOrdered = true;
+                    }
+                    html += `<li>${inlineMarkdown(line.replace(/^\d+\.\s/, ""))}</li>`;
+                } else {
+                    closeLists();
+                    html += `<p>${inlineMarkdown(line)}</p>`;
+                }
+            }
+            closeLists();
+            return html;
+        }
+
+        function renderSourceJobs(jobs) {
+            const items = Array.isArray(jobs) ? jobs.slice(0, 4) : [];
+            if (!items.length) return "<div class=\"source-jobs\"><div class=\"source-job\">暂无可展示的岗位样例，但报告仍基于本次匹配结果生成。</div></div>";
+            return `<div class="source-jobs">${items.map((job) => {
+                const tags = Array.isArray(job.tags) && job.tags.length
+                    ? ` · ${job.tags.slice(0, 3).map(escapeHtml).join(" / ")}`
+                    : "";
+                return `
+                    <div class="source-job">
+                        <div class="source-job-title">${escapeHtml(job.title || "未知岗位")}</div>
+                        <div class="source-job-meta">${escapeHtml(job.company || "未知来源")} · ${escapeHtml(job.city || "城市未标注")} · ${escapeHtml(job.salary || "薪资未标注")} · ${escapeHtml(job.experience || "经验不限")}${tags}</div>
+                    </div>
+                `;
+            }).join("")}</div>`;
+        }
+
+        function renderReport(data) {
+            const isReal = data.is_real_data ?? data.data_source !== "mock";
+            const count = data.job_count ?? 0;
+            const sourceLabel = escapeHtml(data.data_source_label || (isReal ? "相关岗位" : "近似岗位样例"));
+            const sourceKind = "为你匹配到的岗位";
+            const sourceClarify = isReal
+                ? "以下岗位参与了这次报告分析。"
+                : "这次没有匹配到足够贴近的真实岗位，先展示近似岗位样例。你可以把目标岗位写得更具体后重新生成。";
+            badges.innerHTML = `
+                <div class="source-popover">
+                    <button class="badge source-toggle ${isReal ? "success" : ""}" type="button" aria-expanded="false" aria-controls="sourceDetail">
+                        <span class="badge-dot"></span>${sourceKind} · ${count} 个岗位
+                    </button>
+                    <div class="source-detail" id="sourceDetail" hidden>
+                        <strong>${sourceLabel}</strong><br>
+                        ${sourceClarify}
+                        ${renderSourceJobs(data.related_jobs)}
+                    </div>
+                </div>
+                <span class="badge">DeepSeek 生成 · ${escapeHtml(data.ai_model || "deepseek-chat")}</span>
+            `;
+            const sourceToggle = badges.querySelector(".source-toggle");
+            const sourceDetail = badges.querySelector("#sourceDetail");
+            sourceToggle?.addEventListener("click", () => {
+                const isOpen = sourceToggle.getAttribute("aria-expanded") === "true";
+                sourceToggle.setAttribute("aria-expanded", String(!isOpen));
+                sourceDetail.hidden = isOpen;
+            });
+            state.report = data.report || "";
+            reportContent.innerHTML = markdownToHtml(state.report);
+            reportPanel.hidden = false;
+            loadingPanel.classList.remove("open");
+            output.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        document.querySelectorAll(".chips").forEach((groupEl) => {
+            const group = groupEl.dataset.group;
+            const type = groupEl.dataset.type;
+            groupEl.querySelectorAll(".chip").forEach((chip) => {
+                chip.addEventListener("click", () => setGroupValue(group, chip.dataset.value, type, chip));
+            });
+        });
+
+        form.addEventListener("input", updateProgress);
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+            clearError();
+            const payload = buildPayload();
+            const validationError = validate(payload);
+            if (validationError) {
+                showError(validationError);
                 return;
             }
 
-            const btn = e.target.querySelector('.submit-btn');
-            const resultDiv = document.getElementById('result');
-
-            btn.disabled = true;
-            btn.textContent = '正在生成中...';
-
-            resultDiv.style.display = 'block';
-            resultDiv.innerHTML = `
-                <div class="loading">
-                    <div class="loading-spinner"></div>
-                    <p>正在爬取招聘数据并生成规划...</p>
-                    <p style="color: #999; font-size: 13px;">大约需要30-60秒</p>
-                </div>
-            `;
-            resultDiv.scrollIntoView({ behavior: 'smooth' });
+            submitBtn.disabled = true;
+            submitBtn.textContent = "正在生成中…";
+            reportPanel.hidden = true;
+            loadingPanel.classList.add("open");
+            output.scrollIntoView({ behavior: "smooth", block: "start" });
 
             try {
-                const response = await fetch('/api/generate-report', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(data)
+                const apiUrl = location.protocol === "file:" ? "http://localhost:8000/api/generate-report" : "/api/generate-report";
+                const response = await fetch(apiUrl, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
                 });
-
-                if (!response.ok) {
-                    throw new Error('生成失败，请稍后重试');
-                }
-
-                const result = await response.json();
-
-                // 渲染Markdown风格的报告
-                resultDiv.innerHTML = `
-                    <div class="result">
-                        <div class="result-content">${formatReport(result.report)}</div>
-                    </div>
-                `;
+                if (!response.ok) throw new Error(`请求失败 (${response.status})`);
+                const data = await response.json();
+                renderReport(data);
             } catch (error) {
-                resultDiv.innerHTML = `<div class="error">${error.message}</div>`;
+                loadingPanel.classList.remove("open");
+                showError(error instanceof Error ? error.message : "网络异常，请稍后再试");
             } finally {
-                btn.disabled = false;
-                btn.textContent = '生成我的转行规划';
+                submitBtn.disabled = false;
+                submitBtn.textContent = "生成我的转行规划 →";
             }
         });
 
-        // 格式化报告（简单的Markdown转HTML）
-        function formatReport(text) {
-            return text
-                .replace(/^# (.*$)/gm, '<h2>$1</h2>')
-                .replace(/^## (.*$)/gm, '<h3>$1</h3>')
-                .replace(/^### (.*$)/gm, '<h4>$1</h4>')
-                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-                .replace(/- (.*$)/gm, '<li>$1</li>')
-                .replace(/\n\n/g, '</p><p>')
-                .replace(/^/, '<p>')
-                .replace(/$/, '</p>')
-                .replace(/<li>(.*)<\/li>/g, '<ul><li>$1</li></ul>')
-                .replace(/<\/ul>\s*<ul>/g, '');
-        }
+        document.getElementById("copyBtn").addEventListener("click", async () => {
+            try {
+                await navigator.clipboard.writeText(state.report);
+            } catch (_) {}
+        });
+
+        document.getElementById("downloadBtn").addEventListener("click", () => {
+            const blob = new Blob([state.report], { type: "text/markdown;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "转行规划报告.md";
+            a.click();
+            URL.revokeObjectURL(url);
+        });
+
+        document.getElementById("resetBtn").addEventListener("click", () => {
+            Object.assign(state, {
+                major: "",
+                degree: "本科",
+                status: "在校生",
+                cities: [],
+                skills: [],
+                tools: [],
+                interests: [],
+                study_months: "3个月",
+                report: ""
+            });
+            form.reset();
+            document.querySelectorAll(".chip").forEach((chip) => chip.classList.remove("active"));
+            document.querySelector('[data-group="degree"] [data-value="本科"]').classList.add("active");
+            document.querySelector('[data-group="status"] [data-value="在校生"]').classList.add("active");
+            document.querySelector('[data-group="study_months"] [data-value="3个月"]').classList.add("active");
+            syncConditionals();
+            updateProgress();
+            clearError();
+            reportPanel.hidden = true;
+            loadingPanel.classList.remove("open");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        syncConditionals();
+        updateProgress();
     </script>
 </body>
 </html>

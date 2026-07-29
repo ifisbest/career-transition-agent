@@ -20,6 +20,9 @@ class MockReportGenerator:
         cities = ", ".join(profile.cities)
         study_months = profile.study_months
 
+        if self._is_niche_direction(target_job, profile.interests, jobs):
+            return self._generate_niche_report(profile, jobs, target_job)
+
         # 根据岗位类型选择不同的报告模板
         if "产品" in target_job:
             return self._generate_product_report(major, status, skills, cities, study_months, target_job)
@@ -29,6 +32,156 @@ class MockReportGenerator:
             return self._generate_marketing_report(major, status, skills, cities, study_months, target_job)
         else:
             return self._generate_content_report(major, status, skills, cities, study_months, target_job)
+
+    def _is_niche_direction(self, target_job, interests, jobs: List[Dict]) -> bool:
+        text = " ".join([target_job or "", *interests])
+        niche_terms = ["剧场", "场务", "音乐剧", "演员", "短剧", "选角", "试镜", "舞台"]
+        if any(term in text for term in niche_terms):
+            return True
+        return any(
+            job.get("source_type") in {"industry_opportunity_sample", "user_pasted_listing"}
+            for job in jobs
+        )
+
+    def _generate_niche_report(self, profile, jobs: List[Dict], target_job: str) -> str:
+        """生成小众行业方向报告"""
+        major = profile.major
+        status = profile.status
+        skills = ", ".join(profile.skills) or "暂未填写"
+        tools = ", ".join(profile.tools) or "暂未填写"
+        cities = ", ".join(profile.cities) or "不限城市"
+        study_months = profile.study_months
+        sample_count = len(jobs)
+
+        top_tags = []
+        risk_flags = []
+        opportunity_types = []
+        for job in jobs:
+            top_tags.extend(job.get("tags", []))
+            risk_flags.extend(job.get("risk_flags", []))
+            if job.get("opportunity_type"):
+                opportunity_types.append(job["opportunity_type"])
+
+        def top_items(items, n=6):
+            counts = {}
+            for item in items:
+                counts[item] = counts.get(item, 0) + 1
+            return [item for item, _ in sorted(counts.items(), key=lambda kv: kv[1], reverse=True)[:n]]
+
+        top_skills = "、".join(top_items(top_tags)) or "沟通、执行、作品准备"
+        common_risks = "、".join(top_items(risk_flags)) or "项目制收入波动、结算周期、机会真实性"
+        common_types = "、".join(top_items(opportunity_types, 4)) or "项目制、兼职、试镜"
+
+        pasted_note = ""
+        if getattr(profile, "opportunity_text", ""):
+            pasted_note = """
+
+## 08 你粘贴的这条机会：先核验，再投入
+
+这条公告可以作为投递线索，但不要只看"新人可投"或"高薪"。投递前请确认：
+
+1. 是否要求培训费、模卡费、押金或任何提前付款
+2. 是否有明确项目名称、制作主体、拍摄/演出地点和周期
+3. 是否写清楚报酬、结算时间、肖像授权范围和违约条款
+4. 是否可以用公开渠道核验公司或项目真实性
+
+只要对方催你立刻转账、签独家长约，或者承诺"包录用"，就先停下来。
+"""
+
+        return f"""# 你的转行规划报告
+
+---
+
+## 01 你的画像
+
+**专业背景**：{major}｜{status}
+
+**可迁移优势**：你现在想看的不是标准白领岗位，而是更靠近现场、作品和项目机会的方向。{major}背景里的表达、理解、文本感和沟通能力仍然有价值，但需要被转译成作品、试镜材料或现场执行履历。
+
+---
+
+## 02 {target_job} 机会现状
+
+基于{cities}相关行业机会样本（共{sample_count}条）：
+
+- **常见机会类型**：{common_types}
+- **高频能力要求**：{top_skills}
+- **主要风险点**：{common_risks}
+- **行业特点**：机会分散、项目制多、收入不如互联网岗位稳定，但入门试水路径更灵活
+
+---
+
+## 03 你的匹配度
+
+你当前已经有这些可用底子：
+
+- **表达与理解**：来自{major}训练，适合台词理解、公告筛选、观众沟通或现场协作
+- **已有技能**：{skills}
+- **工具基础**：{tools}
+
+还需要补的不是一个证书，而是三类可验证材料：
+
+- 作品材料：照片/视频/作品集/演出或项目记录
+- 行业履历：志愿者、剧社、实习、兼职、跟组经历
+- 风险判断：能看懂合同、结算、授权、收费陷阱
+
+---
+
+## 04 Plan A：低风险试水路径
+
+先从志愿者、实习、兼职、剧社/校园项目、场务助理、短视频出镜这类低门槛入口开始。目标不是马上"转成职业演员/剧场人"，而是在真实现场里验证你是否喜欢这种工作节奏。
+
+---
+
+## 05 Plan B：集中作品化路径
+
+如果你愿意用{study_months}集中准备，可以直接围绕{target_job}做一套投递材料：简历、照片、视频片段、项目记录和自我介绍。这个路径更快，但也更容易遇到收费培训、项目不透明和收入波动。
+
+---
+
+## 06 Plan A 详细方案
+
+### 技能缺口
+
+- 真实现场经验
+- 基础行业术语和流程
+- 简历中的项目化表达
+
+### 本周行动
+
+1. 找3条低风险机会：剧场志愿者、校园剧社、演出场务或正规短视频试拍
+2. 把你的经历改写成"能在现场解决什么问题"
+3. 做一个1页简历，单独列出可排班时间、城市、作品/经历链接
+
+---
+
+## 07 Plan B 详细方案
+
+### 技能缺口
+
+- 可展示作品
+- 试镜/面试表达
+- 合同和收费风险识别
+
+### {study_months}准备计划
+
+- **第1阶段**：完成基础材料，拍一段自我介绍和一段目标方向相关片段
+- **第2阶段**：参加2-3个低成本真实项目，积累履历
+- **第3阶段**：筛选正规招募，集中投递并复盘反馈
+
+### 推荐资源
+
+- 《演员自我修养》：理解表演训练的基本问题
+- B站/公开课的声乐、台词、形体基础训练
+- 本地剧院、艺术中心、剧社、演出志愿者招募渠道
+
+{pasted_note}
+
+## 最后想说
+
+小众行业不是不能转，但它更需要你"小步试水、认真核验、留下作品"。你不需要一次跳进最深处，先拿到一个真实现场，再决定要不要继续往里走。
+
+**不用准备好了再出发。** 但这条路上，每一步都要保护好自己。"""
 
     def _generate_content_report(self, major, status, skills, cities, study_months, target_job) -> str:
         """生成内容运营方向的报告"""
